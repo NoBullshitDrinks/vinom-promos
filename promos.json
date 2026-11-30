@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.3",
-    "generated_at": "2026-10-15T12:00:00Z",
-    "promos_count": 84,
+    "version": "3.4",
+    "generated_at": "2026-11-30T12:00:00Z",
+    "promos_count": 83,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.3 (19/11/2026) : +14 promos, 1 purgee, agenda sur novembre 2026 - decembre 2026 - janvier 2027. Veyret Latour Black Friday sur le Prosecco Fonte (4,40 EUR au lieu de 5,40). Leoube Distribution : offre Fetes CHR (Mix & Match 60+12) et offre Fetes cavistes (48+6 / 60+12 / 120+36). Vignobles Dubard : lancement Duo 11+1 (Bel-Air et la nouvelle cuvee Les Terrasses) et coffrets festifs Moments d Exception (magnums et doubles-magnums). Cheval Quancard Les Tresors de la Maison : deux cartes, tarif depart (22 references) et tarif franco (21 references, paliers 200 / 120 / 60 cols). Boisset Les Promos novembre-decembre (21 blocs, 5+1 et 11+1). Champagne Besserat de Bellefon : quatre cartes - Hiver CHR 18+6, Hiver Entreprises 18+6, offre BGT (10 paliers) et Cuvees de Prestige 2+1. Amaury et Aurore Devillard, offre septembre-decembre (paliers croises prix et gratuite). Joseph Drouhin, offre commerciale (27 references, paliers 36 et 72 bouteilles de la meme appellation). Mise a jour : Dufouleur 11+1 corrige sur le PDF fournisseur - cinq references au lieu de quatre (ajout du Nuits-Saint-Georges 1er Cru Les Poulettes 2021) et franco a 300 EUR HT au lieu de 450. Non reprise car deja en ligne et plus complete : Faiveley vins au verre. Purgee : gerard-bertrand-grands-vins-oct-nov-2026."
+    "maj_note": "v3.4 (30/11/2026) : +9 promos. Agenda bascule sur decembre 2026 - janvier 2027 - fevrier 2027. Domaine Faiveley x3 : Caisse panachee 6 Premiers Crus 2018 (365 EUR HT), Caisse Prestige 5 Grands Crus 2018 (1 200 EUR HT, CHR haut de gamme, 2 caisses max par client), Cadeaux d Affaires 4 caisses de 210 a 800 EUR HT (jusqu au 15/01/2027). Georges Vigouroux x3 : Le Petit Serre 2025 en 2 cartes par canal (cavistes = 3 drop stops par carton, CHR = 6 chevalets par carton, 11 cartons + 1 offert, grille franco 36/72/120/240) et Dry January 2027 Opuscule de Haute Serre Malbec Sobre desalcoolise en 10+2 (01/12 -> 15/01/2027). Chateau Cazeneuve (fournisseur 601, Pic Saint-Loup) : Offre Pros cuvees d Exception, 75 cl et magnums. Pardela Wines : Lupo Meraviglia, 3 coffrets cadeaux offerts des 60 bouteilles, coffrets livres a plat. Joseph Perrier Kressmann : offres a la coupe BSA, 4 cuvees Royale, paliers 36 et 60 cols, restauration uniquement. Mises a jour : Joseph Perrier Q3 - le 5+1 millesimes est limite aux cuvees Vintage et Josephine (dernier PDF fournisseur, retrait de La Cote a Bras, Le Ciergelot et Les Chalmonts) ; Cheval Quancard Tresors (depart et franco) - barrique neuve siglee offerte des 600 cols panaches, hors coffrets, du 25/11 au 15/12/2026 ; nom fournisseur harmonise sur Joseph Perrier Kressmann (JPK), code 550 - 401K04, pour les 4 cartes concernees. Purgees (fin anterieure au 01/12/2026) : mdcv-coffrets-2026, pardela-fins-de-lots-2026, roseline-ete-indien-chr-caviste-2026, lafage-jeroboam-miraflors-2026, aujoux-beaujolais-nouveau-2026-chr, aujoux-beaujolais-nouveau-2026-grossistes, vinibegood-joubert-beaujolais-nouveau-2026, kundrat-lenoir-masse-11plus1-2026, fournier-vins-au-verre-2026, barrere-promos-nouveautes-automne-2026."
   },
   "promos": [
     {
@@ -755,95 +755,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-pro-france-automne-2026-v3.pdf"
     },
     {
-      "id": "mdcv-coffrets-2026",
-      "type": "promotion",
-      "titre": "MDCV — Coffrets premium fin d'année",
-      "tagline": "Plan d'activation T4 2026 · réservé cavistes",
-      "fournisseur": {
-        "nom": "MDCV Châteaux & Vignobles en Provence",
-        "code_vinistoria": "401B32",
-        "numero_fournisseur": 278,
-        "region": "Provence-Corse",
-        "meta": "Le Cannet des Maures (83) · Berne · Ultimate Provence"
-      },
-      "cuvees": [
-        {
-          "nom": "Coffret 1 bouteille Ultimate Provence",
-          "code_seul": "21507",
-          "code_avec_bouteille": "25607",
-          "prix_coffret_seul_ht": 1.2,
-          "prix_avec_bouteille_ht": 9.0,
-          "pmc_ttc": 22.0,
-          "mini_commande": 12
-        },
-        {
-          "nom": "Coffret 3 bouteilles Ultimate Provence",
-          "code_seul": "21511",
-          "code_avec_bouteille": "25608",
-          "prix_coffret_seul_ht": 10.75,
-          "prix_avec_bouteille_ht": 34.5,
-          "pmc_ttc": 60.0,
-          "mini_commande": 6
-        },
-        {
-          "nom": "Coffret 1 bouteille Château de Berne",
-          "code_seul": "23016",
-          "code_avec_bouteille": "25604",
-          "prix_coffret_seul_ht": 1.4,
-          "prix_avec_bouteille_ht": 9.0,
-          "pmc_ttc": 19.0,
-          "mini_commande": 12
-        },
-        {
-          "nom": "Coffret 3 bouteilles Château de Berne",
-          "code_seul": "23017",
-          "code_avec_bouteille": "25609",
-          "prix_coffret_seul_ht": 6.0,
-          "prix_avec_bouteille_ht": 29.0,
-          "pmc_ttc": 49.0,
-          "mini_commande": 6
-        },
-        {
-          "nom": "Coffret Vigneron Château de Berne (1 bt + 2 verres Absolus 38cl Lehmann + tire-bouchon Pulltex)",
-          "code_seul": "22656",
-          "code_avec_bouteille": "25603",
-          "prix_coffret_seul_ht": 25.9,
-          "prix_avec_bouteille_ht": 40.75,
-          "pmc_ttc": 65.0,
-          "mini_commande": 6
-        }
-      ],
-      "mecanique": {
-        "condition": "Coffrets",
-        "description": "Gamme coffrets 1 et 3 bouteilles + Coffret Vigneron pour les ventes de fin d'année.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Coffrets exclusivement réservés aux cavistes. Indiquer le code « coffret avec bouteille » à la commande pour obtenir le prix associé."
-      },
-      "validite": {
-        "debut": "2026-08-31",
-        "fin": "2026-11-30"
-      },
-      "target": "caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Franco 350 € HT (sinon 35 € HT). Minimum 12 coffrets (format 1 bt) / 6 coffrets (format 3 bt et Vigneron)."
-      },
-      "notes_commerciales": "Le Coffret Vigneron (PMC 65 € TTC) est le levier panier moyen le plus fort. Coffrets Berne réservés aux vins du château, pas aux vins de négoce « Berne ».",
-      "alertes": [
-        "Réservé aux cavistes",
-        "Code « coffret avec bouteille » obligatoire à la commande",
-        "Coffret 3 bt Ultimate Provence : non livré à plat, code-barres absent"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-07/MDCV_PLAN_PROMOTIONNEL_T3_2026.pdf",
-        "parsing_method": "manual",
-        "parsing_date": "2026-07-31T12:00:00Z",
-        "status": "manual"
-      }
-    },
-    {
       "id": "marie-stuart-la-sommeliere-2026",
       "type": "nouveaute",
       "titre": "Champagne Marie Stuart — Cuvée La Sommelière Brut",
@@ -1037,184 +948,6 @@
         "fichier": "Promotions/2026-08/Gosset (14 fichiers)",
         "parsing_method": "parseur-promos",
         "parsing_date": "2026-08-24T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "pardela-fins-de-lots-2026",
-      "type": "destockage",
-      "titre": "Pardela Wines — Offre Fins de Lots",
-      "tagline": "Prix € HT départ Vayres (33) · stocks limités",
-      "fournisseur": {
-        "nom": "Pardela Wines",
-        "code_vinistoria": "240 · 401P12",
-        "region": "Vins du Monde",
-        "meta": "Importateur · Vayres (33)"
-      },
-      "cuvees": [
-        {
-          "nom": "Farnese Pipoli Aglianico 2018 (Italie)",
-          "prix_ht": 1.95,
-          "stock": 72
-        },
-        {
-          "nom": "Old Hands Joven Bio 2018 (Espagne)",
-          "prix_ht": 1.95,
-          "stock": 148
-        },
-        {
-          "nom": "Fumées Blanches Gris de Sauvignon rosé 2023",
-          "prix_ht": 1.9,
-          "stock": 93
-        },
-        {
-          "nom": "Fumées Blanches Gris de Sauvignon rosé 2024",
-          "prix_ht": 1.95,
-          "stock": 1000
-        },
-        {
-          "nom": "Mas Tastu Côtes du Roussillon Villages 2018",
-          "prix_ht": 3.95,
-          "stock": 1000
-        },
-        {
-          "nom": "Hermanos Lurton El Duende Bio 2021 (Espagne)",
-          "prix_ht": 3.5,
-          "stock": 1000
-        },
-        {
-          "nom": "Domaine de Nizas Les Combettes rouge 2018",
-          "prix_ht": 3.5,
-          "stock": 578
-        },
-        {
-          "nom": "Balthasar Ress Rhein Riesling Trocken 2022 (Allemagne)",
-          "prix_ht": 9.9,
-          "stock": 438
-        },
-        {
-          "nom": "Hacienda Araucano Cabernet-Sauvignon 2019 (Chili)",
-          "prix_ht": 2.5,
-          "stock": 680
-        },
-        {
-          "nom": "San Polo Brunello di Montalcino 2019 (Italie)",
-          "prix_ht": 26.9,
-          "stock": 54
-        },
-        {
-          "nom": "Von Othegraven Riesling Kanzemer 2020 (Allemagne)",
-          "prix_ht": 25.9,
-          "stock": 19
-        },
-        {
-          "nom": "Pelissero Long Now MAGNUM 2014 (Italie)",
-          "prix_ht": 22.9,
-          "stock": 4
-        }
-      ],
-      "mecanique": {
-        "condition": "Prix fins de lots",
-        "description": "Prix nets fins de lots, départ Vayres (33). Stocks limités et précis par référence.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Offre valable jusqu'à épuisement des stocks. Liste arrêtée au 31/08/2026, mise à jour attendue chaque mois."
-      },
-      "validite": {
-        "debut": "2026-08-31",
-        "fin": "2026-11-30",
-        "note": "Jusqu'à épuisement des stocks : affichée sur les 3 mois glissants. Liste arrêtée au 31/08/2026, fichier actualisé attendu le mois prochain."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": false,
-        "note": "Prix € HT départ Vayres (33)."
-      },
-      "notes_commerciales": "≈45 références, tous pays (Chili, Argentine, Espagne, Italie, Allemagne, Nouvelle-Zélande, Californie, France). Stocks affichés à date.",
-      "alertes": [
-        "Jusqu'à épuisement des stocks — liste actualisée attendue chaque mois",
-        "Stocks très variables : de 1 à 1 000 cols selon la référence",
-        "Prix départ Vayres (33), transport en sus"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/pardela-fins-de-lots-31-08-26.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/PARDELA - Fins de lots 31.08.26.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-02T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "roseline-ete-indien-chr-caviste-2026",
-      "type": "promotion",
-      "titre": "Château Sainte Roseline — Été Indien (CHR & Cavistes)",
-      "tagline": "5+1 et 11+1 selon les cuvées · jusqu'au 30 novembre 2026",
-      "fournisseur": {
-        "nom": "Château Sainte Roseline",
-        "code_vinistoria": "312 · 401R14",
-        "region": "Provence-Corse",
-        "meta": "Les Arcs (83) · Côtes de Provence Cru Classé"
-      },
-      "cuvees": [
-        {
-          "nom": "Lampe de Méduse (Cru Classé) 75cl",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "Collection (Cru Classé) 75cl et 150cl",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "La Chapelle (Cru Classé) 75cl",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "Prestige (AOP Côtes de Provence) 75cl",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "Allégorie (IGP Méditerranée) 75cl",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "Perle de Roseline Sparkling 75cl",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "Charme (AOP Côtes de Provence) 75cl",
-          "mecanique": "11+1 ou 30×75cl + 3×150cl offerts"
-        },
-        {
-          "nom": "Château des Demoiselles (AOP Côtes de Provence) 75cl",
-          "mecanique": "11+1 ou 30×75cl + 3×150cl offerts"
-        }
-      ],
-      "mecanique": {
-        "condition": "5+1 / 11+1",
-        "description": "Mécanique propre à chaque cuvée : 5+1 ou 11+1, avec option 30×75cl + 3×150cl offerts sur Charme et Château des Demoiselles.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Dans la limite des stocks disponibles."
-      },
-      "validite": {
-        "debut": "2026-09-01",
-        "fin": "2026-11-30"
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Réseau CHR & Cavistes."
-      },
-      "notes_commerciales": "Opération « Été Indien 2026, pour prolonger l'été ». Gamme Cru Classé et AOP Côtes de Provence.",
-      "alertes": [
-        "La mécanique change selon la cuvée (5+1 ou 11+1)"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-09/ROSELINE - PROMOTION ETE INDIEN 2026 CHR CAVISTE.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-02T12:00:00Z",
         "status": "auto-parsed"
       }
     },
@@ -1551,7 +1284,7 @@
       "titre": "Joseph Perrier — Offre Q3 Automne-Hiver",
       "tagline": "11+1 sur les BSA, ou 10 % BSA + 5+1 millésimés · 1/09 → 31/12",
       "fournisseur": {
-        "nom": "Joseph Perrier",
+        "nom": "Joseph Perrier Kressmann (JPK)",
         "code_vinistoria": "550 · 401K04",
         "region": "Champagne",
         "meta": "Châlons-en-Champagne · Maison familiale depuis 1825 · HVE 3 et VDC"
@@ -1563,14 +1296,15 @@
           "mecanique": "11+1"
         },
         {
-          "nom": "Millésimés : Vintage, La Côte à Bras, Le Ciergelot, Les Chalmonts, Joséphine",
+          "nom": "Millésimés : Vintage, Joséphine",
           "couleur": "EFF",
-          "mecanique": "5+1"
+          "mecanique": "5+1",
+          "note": "Périmètre restreint le 30/11/2026 : La Côte à Bras, Le Ciergelot et Les Chalmonts ne sont plus concernés par le 5+1 (dernière version du PDF fournisseur)"
         }
       ],
       "mecanique": {
         "condition": "11+1 / 5+1",
-        "description": "Par 36 cols minimum ET 3 références minimum. Commande de 3 BSA panachés et plus : 11+1 sur les BSA. Commande panachée de 3 cuvées dont 1 millésimé minimum : 10 % sur les BSA et 5+1 sur les millésimés.",
+        "description": "Par 36 cols minimum ET 3 références minimum. Commande de 3 BSA panachés et plus : 11+1 sur les BSA. Commande panachée de 3 cuvées dont 1 millésimé minimum : 10 % sur les BSA et 5+1 sur les millésimés, limité aux cuvées Vintage et Joséphine.",
         "panachable": true,
         "cumulable": false,
         "notes_conditions": "Codes JP111 et JP51. Valable sur tous formats et conditionnements (nu / étui). Uniquement clients Direct CHR/Distri, hors dépôt d'agences commerciales, hors RNF et hors marché."
@@ -1585,11 +1319,12 @@
         "franco": null,
         "note": "Direct client CHR / caviste. Contact : vin-champagne@josephperrierkressmann.fr"
       },
-      "notes_commerciales": "Dernier quadrimestre 2026. Les offres à la coupe et le kit nouveau client Joseph Perrier restent actifs en parallèle.",
+      "notes_commerciales": "Dernier quadrimestre 2026. Les offres à la coupe et le kit nouveau client Joseph Perrier restent actifs en parallèle. Périmètre du 5+1 millésimés revu le 30/11/2026 : le dernier PDF fournisseur fait foi.",
       "alertes": [
         "Non cumulable avec l'offre vitrine et les offres à la coupe",
         "Minimum 36 cols ET 3 références différentes",
-        "Réservée aux clients Direct CHR/Distri, hors dépôt d'agences"
+        "Réservée aux clients Direct CHR/Distri, hors dépôt d'agences",
+        "5+1 millésimés limité aux cuvées Vintage et Joséphine — dernière version du PDF fournisseur"
       ],
       "source": {
         "fichier": "Promotions/2026-09/Joseph Perrier_Q3.pdf",
@@ -1604,7 +1339,7 @@
       "titre": "Joseph Perrier — Personnalisation Prestige & B2B",
       "tagline": "Tampographie et sur-mesure pour cadeaux d'affaires et partenariats CHR",
       "fournisseur": {
-        "nom": "Joseph Perrier",
+        "nom": "Joseph Perrier Kressmann (JPK)",
         "code_vinistoria": "550 · 401K04",
         "region": "Champagne",
         "meta": "Châlons-en-Champagne · Maison familiale depuis 1825 · HVE 3 et VDC"
@@ -1809,445 +1544,6 @@
         "parsing_method": "parseur-promos",
         "parsing_date": "2026-09-08T12:00:00Z",
         "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "lafage-jeroboam-miraflors-2026",
-      "type": "destockage",
-      "titre": "Domaine Lafage — Jéroboam Miraflors Rosé (déstockage)",
-      "tagline": "90 bouteilles achetées = 1 jéroboam 300cl offert · 66 unités restantes",
-      "fournisseur": {
-        "nom": "Domaine Lafage",
-        "code_vinistoria": "277 · 401L16",
-        "region": "Occitanie",
-        "meta": "Perpignan (66) · Roussillon"
-      },
-      "cuvees": [
-        {
-          "nom": "Miraflors Rosé — Jéroboam 300cl (offert)",
-          "appellation": "IGP Côtes Catalanes",
-          "couleur": "ROS",
-          "format": "Jéroboam 300cl",
-          "stock": 66
-        }
-      ],
-      "mecanique": {
-        "condition": "90 = 1 jéroboam",
-        "description": "90 bouteilles de Miraflors achetées = 1 jéroboam 300cl de Miraflors Rosé offert.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Opération de déstockage : 66 jéroboams disponibles seulement, jusqu'à épuisement."
-      },
-      "validite": {
-        "debut": "2026-09-02",
-        "fin": "2026-11-30",
-        "note": "Jusqu'à épuisement du stock (66 jéroboams au 02/09/2026) : affichée sur les 3 mois glissants."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Contact : Adrien Bonafé, Responsable Grands Comptes — abonafe@domaine-lafage.com"
-      },
-      "notes_commerciales": "Le jéroboam de Miraflors Rosé est un très bon outil de visibilité en salle ou en vitrine.",
-      "alertes": [
-        "⚠️ Seulement 66 jéroboams disponibles — premier arrivé, premier servi",
-        "Jusqu'à épuisement du stock"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-09/TR_ OPE Jéroboam Miraflors 300cl.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-08T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "aujoux-beaujolais-nouveau-2026-chr",
-      "type": "promotion",
-      "titre": "Aujoux — Beaujolais Nouveau 2026",
-      "tagline": "Gamme complète · tarif franco restauration dégressif",
-      "fournisseur": {
-        "nom": "Les Vins J.M. Aujoux",
-        "code_vinistoria": "109 · 401A01",
-        "region": "Bourgogne",
-        "meta": "Négociant — Fleurie (69) · Depuis 1938"
-      },
-      "cuvees": [
-        {
-          "nom": "Le Bistrot d'Aujoux",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,00 € → 5,20 € HT selon palier"
-        },
-        {
-          "nom": "Cochon Chic — Tradition Française (HVE)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "5,85 € → 5,10 € HT · 6,70 € → 5,65 € avec op. Cochon Chic"
-        },
-        {
-          "nom": "Le Bouquet de Maggy — Cuvée Robert Sarrau (HVE, sans sulfites ajoutés)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,30 € → 5,55 € HT"
-        },
-        {
-          "nom": "Le P'tit Baptiste Glou glou — Domaine Perraud (HVE)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,10 € → 5,30 € HT"
-        },
-        {
-          "nom": "« Faites un vœu » — Beaujolais BIO (FR-BIO-01)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "7,00 € → 6,00 € HT"
-        },
-        {
-          "nom": "La Tête à l'Envers — NOUVEAUTÉ",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "5,80 € → 5,00 € HT"
-        },
-        {
-          "nom": "Les Guinguettes — Rosé",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": "ROS",
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,10 € → 5,30 € HT"
-        },
-        {
-          "nom": "Les Guinguettes — Pot lyonnais 50 cl",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "50cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "5,60 € → 4,88 € HT"
-        },
-        {
-          "nom": "Le Coq — Sélection Fabrice Sommier MOF",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,10 € → 5,30 € HT"
-        },
-        {
-          "nom": "Les Hauts de Lacarelle (HVE)",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,40 € → 5,65 € HT"
-        },
-        {
-          "nom": "Domaine des Teissonnières (HVE)",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "6,40 € → 5,65 € HT"
-        },
-        {
-          "nom": "Fontaine à vin BIB 3 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB3L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "19,90 € → 16,90 € HT"
-        },
-        {
-          "nom": "Fontaine à vin BIB 5 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB5L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "30,90 € → 27,00 € HT"
-        },
-        {
-          "nom": "Fontaine à vin BIB 10 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB10L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "59,50 € → 51,50 € HT"
-        }
-      ],
-      "mecanique": {
-        "condition": "Tarif franco restauration dégressif · 5 paliers",
-        "description": "Paliers de 66 à 96 b., 102 à 240 b., 246 à 420 b., 426 à 594 b. et 600 b. et plus. Opération Cochon Chic : 24 bouteilles achetées = 1 carton de 6 pâtés de campagne au cognac 180 g, origine France (5,85 € sans pâté, 6,70 € avec, au premier palier). Kits PLV offerts sur les volumes Cochon Chic et Bouquet de Maggy (affiches, tabliers, chapeaux, tire-bouchons, ballons) et kit JM Aujoux.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Sans engagement sauf vente, sous réserve de l'évolution des cours. Date limite de passage de commande : mardi 20 octobre 2026. Mise en vente le jeudi 19 novembre 2026."
-      },
-      "validite": {
-        "debut": "2026-09-09",
-        "fin": "2026-11-30",
-        "note": "Date limite de passage de commande : mardi 20 octobre 2026. Mise en vente le jeudi 19 novembre 2026."
-      },
-      "target": "chr",
-      "audience": "pro",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": true,
-        "condition_franco": "Franco restauration à partir de 66 bouteilles"
-      },
-      "notes_commerciales": "Tarif départ également disponible (3,90 € à 4,55 € HT la btl, 4,30 € en Beaujolais-Villages) : https://nobullshitdrinks.github.io/vinom-promos/aujoux-beaujolais-nouveau-2026-tarif-depart.pdf — Présentation complète de la gamme : https://nobullshitdrinks.github.io/vinom-promos/aujoux-beaujolais-nouveau-2026-presentation.pdf",
-      "alertes": [],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/aujoux-beaujolais-nouveau-2026-franco-restauration.pdf",
-      "source": {
-        "fichier": "AUJOUX - BEAUJOLAIS NOUVEAU 2026 FRANCO RESTAURATION.pdf",
-        "parsing_method": "manual",
-        "parsing_date": "2026-09-09T14:00:00Z",
-        "status": "manual"
-      }
-    },
-    {
-      "id": "aujoux-beaujolais-nouveau-2026-grossistes",
-      "type": "promotion",
-      "titre": "Aujoux — Beaujolais Nouveau 2026 (grossistes)",
-      "tagline": "Gamme complète · tarif gros franco, prix unique",
-      "fournisseur": {
-        "nom": "Les Vins J.M. Aujoux",
-        "code_vinistoria": "109 · 401A01",
-        "region": "Bourgogne",
-        "meta": "Négociant — Fleurie (69) · Depuis 1938"
-      },
-      "cuvees": [
-        {
-          "nom": "Le Bistrot d'Aujoux",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Cochon Chic — Tradition Française (HVE)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Le Bouquet de Maggy — Cuvée Robert Sarrau (HVE, sans sulfites ajoutés)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Le P'tit Baptiste Glou glou — Domaine Perraud (HVE)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "« Faites un vœu » — Beaujolais BIO (FR-BIO-01)",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "La Tête à l'Envers — NOUVEAUTÉ",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Les Guinguettes — Rosé",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": "ROS",
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Les Guinguettes — Pot lyonnais 50 cl",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "50cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Le Coq — Sélection Fabrice Sommier MOF",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Les Hauts de Lacarelle (HVE)",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Domaine des Teissonnières (HVE)",
-          "appellation": "Beaujolais-Villages Nouveau",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Fontaine à vin BIB 3 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB3L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Fontaine à vin BIB 5 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB5L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        },
-        {
-          "nom": "Fontaine à vin BIB 10 L",
-          "appellation": "Beaujolais Nouveau",
-          "millesime": "2026",
-          "format": "BIB10L",
-          "couleur": null,
-          "au_tarif_vinom": false,
-          "mecanique_ligne": null
-        }
-      ],
-      "mecanique": {
-        "condition": "Tarif gros franco · prix unique",
-        "description": "Bistrot 4,90 € · Tête à l'Envers 4,90 € · Le Coq 4,96 € · P'tit Baptiste 4,99 € · Cochon Chic 4,97 € sans pâté / 5,80 € avec op. · Bouquet de Maggy 5,10 € · Faites un vœu 5,55 € · Guinguettes 5,01 € rosé et 4,77 € pot 50 cl · Lacarelle et Teissonnières 5,25 €. BIB 15,50 € (3 L), 25,50 € (5 L), 47,90 € (10 L).",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Sans engagement sauf vente, sous réserve de l'évolution des cours. Date limite de passage de commande : mardi 20 octobre 2026. Mise en vente le jeudi 19 novembre 2026."
-      },
-      "validite": {
-        "debut": "2026-09-09",
-        "fin": "2026-11-30",
-        "note": "Date limite de passage de commande : mardi 20 octobre 2026. Mise en vente le jeudi 19 novembre 2026."
-      },
-      "target": "chr_grossiste",
-      "audience": "grossistes",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": true,
-        "condition_franco": "Franco restauration à partir de 66 bouteilles"
-      },
-      "notes_commerciales": "Kit Grossiste PLV : 100 affiches interpro, 15 affiches Coq, 15 Maggy, 30 Cochon Chic, 6 banderoles, 125 chevalets, 4 tabliers, 8 couteaux sommeliers, 7 chapeaux, 25 ballons.",
-      "alertes": [],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/aujoux-beaujolais-nouveau-2026-tarif-gros-franco.pdf",
-      "source": {
-        "fichier": "AUJOUX - BEAUJOLAIS NOUVEAU 2026 TARIF GROS FRANCO.pdf",
-        "parsing_method": "manual",
-        "parsing_date": "2026-09-09T14:00:00Z",
-        "status": "manual"
-      }
-    },
-    {
-      "id": "vinibegood-joubert-beaujolais-nouveau-2026",
-      "type": "promotion",
-      "titre": "Vini Be Good — Domaine Joubert, Beaujolais Nouveau 2026",
-      "tagline": "Cuvée à l'ancienne · vin de domaine, mis en bouteille à la propriété",
-      "fournisseur": {
-        "nom": "Vini Be Good",
-        "code_vinistoria": "148 · 401V02",
-        "region": "Bourgogne",
-        "meta": "Domaine Joubert — Quincié-en-Beaujolais (69) · offre Beaujolais Nouveau"
-      },
-      "cuvees": [
-        {
-          "nom": "Domaine Joubert — Cuvée à l'ancienne",
-          "appellation": "Beaujolais Nouveau AOP",
-          "millesime": "2026",
-          "format": "75cl",
-          "couleur": "ROU",
-          "au_tarif_vinom": false,
-          "mecanique_ligne": "5,90 € HT départ / 6,90 € HT franco"
-        }
-      ],
-      "mecanique": {
-        "condition": "5,90 € HT départ · 6,90 € HT franco",
-        "description": "Offre spéciale de précommande. Vin de domaine, 12,5 % vol., mis en bouteille à la propriété par l'EARL Joubert Marc à Quincié-en-Beaujolais.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Dans la limite des stocks. Réservation à passer avant la clôture des commandes Beaujolais Nouveau."
-      },
-      "validite": {
-        "debut": "2026-09-09",
-        "fin": "2026-11-30",
-        "note": "Date limite de passage de commande : mardi 20 octobre 2026. Mise en vente le jeudi 19 novembre 2026."
-      },
-      "target": "chr_caviste",
-      "audience": "pro",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": true,
-        "condition_franco": "Tarif pro franco 6,90 € HT/btl"
-      },
-      "notes_commerciales": "Tarif pro départ : https://nobullshitdrinks.github.io/vinom-promos/vinibegood-joubert-beaujolais-nouveau-2026-pro-depart.pdf — Mise en vente le jeudi 19 novembre 2026.",
-      "alertes": [
-        "Dans la limite des stocks — premier arrivé, premier servi"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/vinibegood-joubert-beaujolais-nouveau-2026-pro-franco.pdf",
-      "source": {
-        "fichier": "offre beaujolais nouveau 2026 pro franco.pdf",
-        "parsing_method": "manual",
-        "parsing_date": "2026-09-09T14:00:00Z",
-        "status": "manual"
       }
     },
     {
@@ -2931,215 +2227,6 @@
         "fichier": "Promotions/2026-09/OP CRUS DU MACONNAIS - AUJOUX.pdf",
         "parsing_method": "parseur-promos",
         "parsing_date": "2026-09-22T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "kundrat-lenoir-masse-11plus1-2026",
-      "type": "promotion",
-      "titre": "Kundrat & Fils — Offre 11+1 Lenoir & Masse",
-      "tagline": "Mâcon (Benoit Lenoir) et Givry (Domaine Masse) · jusqu'au 30/11 ou épuisement",
-      "fournisseur": {
-        "nom": "Kundrat & Fils",
-        "code_vinistoria": "272 · 401K02",
-        "region": "Bourgogne",
-        "meta": "Beaune (21) · Domaine Benoit Lenoir (Mâcon) · Domaine Masse (Givry)"
-      },
-      "cuvees": [
-        {
-          "nom": "Mâcon Rouge — Domaine Benoit Lenoir",
-          "appellation": "Mâcon",
-          "millesime": "2025",
-          "couleur": "RGE",
-          "vigneron": "Benoit Lenoir",
-          "prix_depart_300": 6.8,
-          "prix_franco_36": 9.4,
-          "prix_franco_60": 9.1,
-          "prix_franco_126": 8.75
-        },
-        {
-          "nom": "Mâcon Blanc — Domaine Benoit Lenoir",
-          "appellation": "Mâcon",
-          "millesime": "2025",
-          "couleur": "BLC",
-          "vigneron": "Benoit Lenoir",
-          "prix_depart_300": 5.9,
-          "prix_franco_36": 8.4,
-          "prix_franco_60": 8.1,
-          "prix_franco_126": 7.75
-        },
-        {
-          "nom": "Givry Rouge — Domaine Masse",
-          "appellation": "Givry",
-          "millesime": "2024",
-          "couleur": "RGE",
-          "vigneron": "Domaine Masse",
-          "prix_depart_300": 12.7,
-          "prix_franco_36": 16.0,
-          "prix_franco_60": 15.7,
-          "prix_franco_126": 15.35
-        },
-        {
-          "nom": "Givry Blanc — Domaine Masse",
-          "appellation": "Givry",
-          "millesime": "2024",
-          "couleur": "BLC",
-          "vigneron": "Domaine Masse",
-          "prix_depart_300": 12.8,
-          "prix_franco_36": 16.1,
-          "prix_franco_60": 15.8,
-          "prix_franco_126": 15.45
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1",
-        "description": "11 bouteilles achetées + 1 offerte, sur les quatre cuvées.",
-        "panachable": null,
-        "cumulable": false,
-        "notes_conditions": "Quatre colonnes tarifaires : départ dès 300 bouteilles, puis franco 36 / 60 / 126 bouteilles."
-      },
-      "validite": {
-        "debut": "2026-09-01",
-        "fin": "2026-11-30",
-        "note": "Jusqu'au 30/11/2026 ou épuisement des stocks."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Tarif départ dès 300 btl, ou franco selon le volume (36 / 60 / 126 btl)."
-      },
-      "notes_commerciales": "Kundrat & Fils (Beaune) porte les vins de Benoit Lenoir (Mâcon) et du Domaine Masse (Givry).",
-      "alertes": [
-        "Jusqu'au 30/11/2026 ou épuisement des stocks",
-        "Le tarif départ ne s'applique qu'à partir de 300 bouteilles"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/09-26-offre-11-1-lenoir-masse-kundrat.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/09-26 OFFRE 11+1 LENOIR - MASSE_KUNDRAT.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-25T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "fournier-vins-au-verre-2026",
-      "type": "promotion",
-      "titre": "Fournier Père & Fils — Offre saisonnière carte vins au verre",
-      "tagline": "11+1 sur 5 gammes · paliers 24, 36 ou 66 bouteilles · 1/10 → 30/11",
-      "fournisseur": {
-        "nom": "Domaine Fournier Père & Fils",
-        "code_vinistoria": "183 · 401F07",
-        "region": "Loire",
-        "meta": "Verdigny (18) · Sancerre · Pouilly-Fumé · Menetou-Salon"
-      },
-      "cuvees": [
-        {
-          "nom": "Les Bouffants — Sancerre Blanc, Terroir de Caillottes 2022",
-          "appellation": "Sancerre",
-          "millesime": "2022",
-          "couleur": "BLC",
-          "gamme": "Parcellaires"
-        },
-        {
-          "nom": "Terres Blanches — Sancerre Blanc 2023",
-          "appellation": "Sancerre",
-          "millesime": "2023",
-          "couleur": "BLC",
-          "gamme": "Terroirs"
-        },
-        {
-          "nom": "Terres Blanches — Sancerre Rouge 2022",
-          "appellation": "Sancerre",
-          "millesime": "2022",
-          "couleur": "RGE",
-          "gamme": "Terroirs"
-        },
-        {
-          "nom": "Village de Verdigny — Sancerre Blanc 2025",
-          "appellation": "Sancerre",
-          "millesime": "2025",
-          "couleur": "BLC",
-          "gamme": "Villages"
-        },
-        {
-          "nom": "Village de Saint-Andelain — Pouilly-Fumé 2025",
-          "appellation": "Pouilly-Fumé",
-          "millesime": "2025",
-          "couleur": "BLC",
-          "gamme": "Villages"
-        },
-        {
-          "nom": "Village de Sancerre — Sancerre Rouge 2025",
-          "appellation": "Sancerre",
-          "millesime": "2025",
-          "couleur": "RGE",
-          "gamme": "Villages"
-        },
-        {
-          "nom": "Côtes de Morogues — Menetou-Salon Blanc 2025",
-          "appellation": "Menetou-Salon",
-          "millesime": "2025",
-          "couleur": "BLC",
-          "gamme": "Appellations"
-        },
-        {
-          "nom": "Côtes de Morogues — Menetou-Salon Rouge 2023/2024",
-          "appellation": "Menetou-Salon",
-          "millesime": "2023/2024",
-          "couleur": "RGE",
-          "gamme": "Appellations"
-        },
-        {
-          "nom": "Sauvignon Blanc, Loire 2024/2025",
-          "appellation": "Loire",
-          "millesime": "2024/2025",
-          "couleur": "BLC",
-          "gamme": "MMM"
-        },
-        {
-          "nom": "Chenin Blanc, Loire 2024/2025",
-          "appellation": "Loire",
-          "millesime": "2024/2025",
-          "couleur": "BLC",
-          "gamme": "MMM"
-        },
-        {
-          "nom": "Pinot Noir, France 2025",
-          "appellation": "France",
-          "millesime": "2025",
-          "couleur": "RGE",
-          "gamme": "MMM"
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1",
-        "description": "11+1 bouteille gratuite, avec un palier de déclenchement différent selon la gamme : 24 btl (Parcellaires, Terroirs), 36 btl (Villages, Appellations), 66 btl par vin (MMM).",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Panachables par gamme, avec un minimum de 12 bouteilles par cuvée (sauf MMM : 66 bouteilles par vin). Non cumulable avec toute autre remise. Applicable uniquement sur les millésimes concernés."
-      },
-      "validite": {
-        "debut": "2026-10-01",
-        "fin": "2026-11-30"
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Offre réservée aux professionnels — CHR."
-      },
-      "notes_commerciales": "Offre conçue pour construire une carte de vins au verre en Sancerre, Pouilly-Fumé et Menetou-Salon.",
-      "alertes": [
-        "Le palier de déclenchement change selon la gamme (24, 36 ou 66 bouteilles)",
-        "Minimum 12 bouteilles par cuvée pour le panachage",
-        "Non cumulable avec toute autre remise"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-promotionnelle-fpf-vins-au-verre-fournier.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/Offre promotionnelle FPF - vins au verre_FOURNIER.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-25T12:00:00Z",
         "status": "auto-parsed"
       }
     },
@@ -3917,8 +3004,8 @@
       "titre": "Joseph-Perrier Kressmann — Offre de fin d'année (Bordeaux)",
       "tagline": "24 crus · 11+1, 5+1 et 4+2 · prix barrés",
       "fournisseur": {
-        "nom": "Joseph-Perrier Kressmann",
-        "code_vinistoria": "550",
+        "nom": "Joseph Perrier Kressmann (JPK)",
+        "code_vinistoria": "550 · 401K04",
         "region": "Bordeaux",
         "meta": "JPK Grands Crus · négociant bordelais"
       },
@@ -4228,8 +3315,8 @@
       "titre": "Joseph-Perrier Kressmann — Offre Bourgogne",
       "tagline": "Domaine Glantenet 11+1 · coup de cœur Prunier-Bonheur",
       "fournisseur": {
-        "nom": "Joseph-Perrier Kressmann",
-        "code_vinistoria": "550",
+        "nom": "Joseph Perrier Kressmann (JPK)",
+        "code_vinistoria": "550 · 401K04",
         "region": "Bourgogne",
         "meta": "JPK Grands Crus · gamme Bourgogne"
       },
@@ -4956,113 +4043,6 @@
         "fichier": "Promotions/2026-10/G Lorents_Offre spéciale fin d'année 1+1_2026.pdf"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/g-lorents-offre-speciale-fin-d-annee-1-1-2026.pdf"
-    },
-    {
-      "id": "barrere-promos-nouveautes-automne-2026",
-      "type": "promotion",
-      "titre": "Barrère & Capdevielle — Promos et nouveautés d'automne",
-      "tagline": "Une quarantaine de références du monde entier · jusqu'au 30/11",
-      "fournisseur": {
-        "nom": "Barrère & Capdevielle",
-        "code_vinistoria": "692",
-        "region": "Vins du Monde",
-        "meta": "Saint-Sulpice-de-Faleyrens (33) · Château La Chapelle Lescours"
-      },
-      "cuvees": [
-        {
-          "nom": "NOUVEAUTÉS — Chili, Afrique du Sud, Hongrie, Géorgie",
-          "couleur": "Multi",
-          "note": "VIK A Carmenère et La Piu Belle (Cochapoal Valley) · Bruce Jack Lifestyle Chenin Blanc et Syrah (Western Cape) · Kvaszinger Furmint-Harslevelu Tokaj sec et Tokaj 5 Puttonyos 50 cl · Shilda Kakabadze Saperavi et Rkatsiteli (Géorgie)"
-        },
-        {
-          "nom": "VIETTI — icône du Piémont",
-          "appellation": "Italie · Piémont",
-          "couleur": "RGE",
-          "note": "Dolcetto d'Alba Tre Vigne · Barbera d'Alba Tre Vigne · Barolo — 5 % au carton pour 1 référence, 10 % pour 2, 15 % pour 3 et plus"
-        },
-        {
-          "nom": "CONTADOR — icône de la Rioja",
-          "appellation": "Espagne · Rioja",
-          "couleur": "RGE",
-          "note": "Contador (millésimes 2007 à 2022, de 168 à 234 € HT) — 10 % pour 1 bouteille, 15 % pour 3 et plus · La Cueva del Contador — 5+1"
-        },
-        {
-          "nom": "BRUNELLO & CHIANTI CLASSICO",
-          "appellation": "Italie · Toscane",
-          "couleur": "RGE",
-          "note": "Casanova di Neri et Tenuta Nuova (Brunello di Montalcino) en 5+1 · Querciabella Chianti Classico en 5+1 · Querciabella Ardalico en 10+2"
-        },
-        {
-          "nom": "BULLES ET LIMONCELLO",
-          "appellation": "Italie",
-          "couleur": "Multi",
-          "note": "Prosecco Belstar Brut en 9+3 · Ferrari Perlé 2018 (Trento, méthode traditionnelle) en 5+1 · Limoncello Brotto 1895 en 11+1 (droits et vignettes non inclus)"
-        },
-        {
-          "nom": "SARDAIGNE & POUILLES",
-          "appellation": "Italie",
-          "couleur": "Multi",
-          "note": "Agripunica Montessu et Samas en 11+1 · Notte Rossa Negroamaro et Susumaniello en 5+1 · La Traversata Primitivo (bio) en 11+1"
-        },
-        {
-          "nom": "VÉNÉTIE & TOSCANE",
-          "appellation": "Italie",
-          "couleur": "Multi",
-          "note": "Il Palagio Message in the Bottle rosso et bianco (Sting) en 5+1 · Podere San Cristoforo Cuvée Ann en 11+1 · Arco dei Covi Valpolicella Superiore en 11+1 · Musella Valpolicella Superiore et Amarone en 5+1"
-        },
-        {
-          "nom": "L'ÉLÉGANCE ITALIENNE",
-          "appellation": "Italie",
-          "couleur": "Multi",
-          "note": "Umani Ronchi Pelago · Terlano Pinot Noir · Decugnano di Barbi rosso et bianco — 5+1"
-        },
-        {
-          "nom": "BODEGAS ARGENTINE & ESPAGNOLE",
-          "appellation": "Argentine · Espagne",
-          "couleur": "Multi",
-          "note": "El Enemigo Malbec en 5+1 · Gran Enemigo — 10 % par 3 bouteilles · Exopto Horizonte Tinto et Field Blend Blanco (Rioja) en 5+1"
-        },
-        {
-          "nom": "LIBAN",
-          "appellation": "Vallée de la Bekaa",
-          "couleur": "RGE",
-          "note": "Château Kefraya rouge — 5+1"
-        }
-      ],
-      "mecanique": {
-        "condition": "5+1 · 11+1 · 10+2 · 9+3 · remises au carton",
-        "description": "Catalogue de promotions et nouveautés, mécanique propre à chaque maison : gratuités (5+1, 11+1, 10+2, 9+3) ou remises au carton (5 %, 10 %, 15 %).",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Tarifs indicatifs équivalents au tarif franco 60 bouteilles HT, panachables avec d'autres vins. Ces prix ne comprennent ni la promotion ni la dégressivité tarifaire : ils donnent le positionnement le plus élevé de la référence."
-      },
-      "validite": {
-        "debut": "2026-09-01",
-        "fin": "2026-11-30",
-        "note": "Septembre-octobre-novembre 2026. Valable pour toute commande livrée dans la période, sous réserve de disponibilité ou jusqu'à épuisement des stocks."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": true,
-        "note": "Tarif franco 60 bouteilles HT, panachable avec d'autres vins."
-      },
-      "notes_commerciales": "Catalogue d'importation : Italie (Piémont, Toscane, Vénétie, Sardaigne, Pouilles, Ombrie, Marches, Alto Adige, Trento), Espagne, Argentine, Chili, Afrique du Sud, Hongrie, Géorgie et Liban. Le détail complet, référence par référence, est dans le PDF.",
-      "alertes": [
-        "Les prix affichés sont des tarifs indicatifs franco 60, hors promotion et hors dégressivité",
-        "Mécanique différente selon la maison — vérifier ligne à ligne dans le PDF",
-        "Kvaszinger Tokaj, Shilda Kakabadze et Prosecco Belstar : disponibles depuis le 1er octobre",
-        "Limoncello Brotto 1895 : droits et vignettes non inclus",
-        "Sous réserve de disponibilité ou jusqu'à épuisement des stocks"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-10-27T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-10/PROMO ET NOUVEAUTES SEPT_OCT_NOV 2026 BARRERE.pdf"
-      },
-      "audience": "pro cavistes",
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/promo-et-nouveautes-sept-oct-nov-2026-barrere.pdf"
     },
     {
       "id": "uc-patchwork-medoc-2026",
@@ -6439,7 +5419,7 @@
         "description": "Vingt-deux références à prix remisé, avec une gratuité propre à chacune. Tarif départ.",
         "panachable": true,
         "cumulable": false,
-        "notes_conditions": "Panachable sur l'ensemble des gammes. Transport facturé selon la quantité totale commandée. Conditionnement par carton de 6."
+        "notes_conditions": "Panachable sur l'ensemble des gammes. Transport facturé selon la quantité totale commandée. Conditionnement par carton de 6 Du 25/11 au 15/12/2026 : 1 barrique neuve siglée Cheval Quancard (valeur 90 € HT) offerte pour toute commande de 600 cols panachés, hors coffrets."
       },
       "validite": {
         "debut": "2026-10-01",
@@ -6457,7 +5437,8 @@
         "Tarif DÉPART — le transport est facturé en plus, selon la quantité totale commandée",
         "Château Pillebart : présent uniquement sur la grille départ, absent du tarif franco",
         "Panachable sur l'ensemble des gammes",
-        "Conditionnement par carton de 6"
+        "Conditionnement par carton de 6",
+        "Barrique neuve siglée offerte dès 600 cols panachés (hors coffrets), du 25/11 au 15/12/2026"
       ],
       "source": {
         "parsing_method": "parseur-promos",
@@ -6758,7 +5739,7 @@
         "description": "Même sélection qu'au tarif départ, mais en franco, avec trois paliers de prix selon la quantité totale commandée : 200, 120 ou 60 cols.",
         "panachable": true,
         "cumulable": false,
-        "notes_conditions": "Panachable sur l'ensemble des gammes. Transport facturé selon la quantité totale commandée. Conditionnement par carton de 6."
+        "notes_conditions": "Panachable sur l'ensemble des gammes. Transport facturé selon la quantité totale commandée. Conditionnement par carton de 6 Du 25/11 au 15/12/2026 : 1 barrique neuve siglée Cheval Quancard (valeur 90 € HT) offerte pour toute commande de 600 cols panachés, hors coffrets."
       },
       "validite": {
         "debut": "2026-10-01",
@@ -6776,7 +5757,8 @@
         "Tarif FRANCO — les paliers se calculent sur la quantité TOTALE commandée, pas par référence",
         "Château Pillebart n'est pas repris sur cette grille (il est au tarif départ uniquement)",
         "Panachable sur l'ensemble des gammes",
-        "Conditionnement par carton de 6"
+        "Conditionnement par carton de 6",
+        "Barrique neuve siglée offerte dès 600 cols panachés (hors coffrets), du 25/11 au 15/12/2026"
       ],
       "source": {
         "parsing_method": "parseur-promos",
@@ -7915,6 +6897,644 @@
         "fichier": "Promotions/2026-11/DROUHIN - 2026 Offre commerciale _21 10 26.pdf"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/drouhin-2026-offre-commerciale-21-10-26.pdf"
+    },
+    {
+      "id": "faiveley-caisse-panachee-1ers-crus-2026",
+      "type": "promotion",
+      "titre": "Domaine Faiveley — Caisse panachée 6 Premiers Crus 2018",
+      "tagline": "365 € HT les 6 bouteilles · caisse bois · jusqu'au 31/12",
+      "fournisseur": {
+        "nom": "Domaine Faiveley",
+        "code_vinistoria": "359 · 401F19",
+        "region": "Bourgogne",
+        "meta": "Nuits-Saint-Georges (21) · Domaine depuis 1825"
+      },
+      "cuvees": [
+        {
+          "nom": "Nuits-Saint-Georges 1er Cru « Aux Chaignots » 2018 — Domaine",
+          "appellation": "AOP Nuits-Saint-Georges 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Nuits-Saint-Georges 1er Cru « Les Damodes » 2018 — Domaine",
+          "appellation": "AOP Nuits-Saint-Georges 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Nuits-Saint-Georges 1er Cru « Les Porêts-Saint-Georges » 2018 — Domaine",
+          "appellation": "AOP Nuits-Saint-Georges 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Gevrey-Chambertin 1er Cru « Les Cazetiers » 2018 — Domaine",
+          "appellation": "AOP Gevrey-Chambertin 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Gevrey-Chambertin 1er Cru « Lavaux Saint-Jacques » 2018 — Domaine",
+          "appellation": "AOP Gevrey-Chambertin 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Volnay 1er Cru « Santenots » 2018",
+          "appellation": "AOP Volnay 1er Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        }
+      ],
+      "mecanique": {
+        "condition": "365 € HT la caisse",
+        "description": "Caisse bois de 6 bouteilles 75 cl, six Premiers Crus différents du millésime 2018, à 365 € HT.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Les prix s'entendent en euros hors taxes. Livraison uniquement en caisses bois de 6 bouteilles. Offre non cumulable avec aucune autre promotion, n'entrant ni dans le calcul de remises quantitatives éventuelles ni dans celui du franco."
+      },
+      "validite": {
+        "debut": "2026-01-01",
+        "fin": "2026-12-31",
+        "note": "Janvier-décembre 2026, dans la limite des stocks disponibles."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": false,
+        "note": "Livraison uniquement en caisse bois de 6 bouteilles. N'entre pas dans le calcul du franco."
+      },
+      "notes_commerciales": "Six Premiers Crus différents pour 365 € HT, soit 60,83 € la bouteille : le 2018 bourguignon à un prix qu'on ne retrouve pas à l'unité. Trois Nuits-Saint-Georges, deux Gevrey-Chambertin et un Volnay Santenots.",
+      "alertes": [
+        "Non cumulable avec toute autre promotion",
+        "N'entre pas dans le calcul du franco ni des remises quantitatives",
+        "Livraison uniquement en caisse bois de 6 bouteilles"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Caisse panachée 1ers Crus 2018 - domaine Faiveley.pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/caisse-panachee-1ers-crus-2018-domaine-faiveley.pdf"
+    },
+    {
+      "id": "faiveley-caisse-prestige-2026",
+      "type": "promotion",
+      "titre": "Domaine Faiveley — Caisse Prestige 5 Grands Crus 2018",
+      "tagline": "1 200 € HT les 6 bouteilles · CHR haut de gamme · max 2 caisses",
+      "fournisseur": {
+        "nom": "Domaine Faiveley",
+        "code_vinistoria": "359 · 401F19",
+        "region": "Bourgogne",
+        "meta": "Nuits-Saint-Georges (21) · Domaine depuis 1825"
+      },
+      "cuvees": [
+        {
+          "nom": "Charmes-Chambertin Grand Cru 2018",
+          "appellation": "AOP Charmes-Chambertin Grand Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 2
+        },
+        {
+          "nom": "Clos-de-Vougeot Grand Cru 2018 — Domaine",
+          "appellation": "AOP Clos-de-Vougeot Grand Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Corton « Clos des Cortons Faiveley » Grand Cru Monopole 2018 — Domaine",
+          "appellation": "AOP Corton Grand Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Latricières-Chambertin Grand Cru 2018 — Domaine",
+          "appellation": "AOP Latricières-Chambertin Grand Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        },
+        {
+          "nom": "Mazis-Chambertin Grand Cru 2018 — Domaine",
+          "appellation": "AOP Mazis-Chambertin Grand Cru",
+          "millesime": "2018",
+          "couleur": "RGE",
+          "quantite": 1
+        }
+      ],
+      "mecanique": {
+        "condition": "1 200 € HT la caisse",
+        "description": "Caisse bois de 6 bouteilles 75 cl, cinq Grands Crus de la Côte de Nuits et de la Côte de Beaune, à 1 200 € HT.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Les prix s'entendent en euros hors taxes. Livraison uniquement en caisses bois de 6 bouteilles. Offre non cumulable avec aucune autre promotion, n'entrant ni dans le calcul de remises quantitatives éventuelles ni dans celui du franco. Offre réservée à la clientèle CHR haut de gamme et limitée à deux caisses maximum par client. Le domaine se réserve le droit de refuser une commande hors de ce cadre."
+      },
+      "validite": {
+        "debut": "2026-01-01",
+        "fin": "2026-12-31",
+        "note": "Janvier-décembre 2026, dans la limite des stocks disponibles."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": false,
+        "note": "Livraison uniquement en caisse bois de 6 bouteilles. N'entre pas dans le calcul du franco."
+      },
+      "notes_commerciales": "Cinq Grands Crus 2018 dont le Clos des Cortons Faiveley, monopole du domaine, pour 200 € HT la bouteille. Réservée au CHR haut de gamme et plafonnée à deux caisses par client : à proposer en priorité, les volumes sont contraints.",
+      "alertes": [
+        "Réservée à la clientèle CHR haut de gamme",
+        "Limitée à deux caisses maximum par client",
+        "Le domaine se réserve le droit de refuser une commande hors de ce cadre",
+        "N'entre pas dans le calcul du franco ni des remises quantitatives"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Caisse Prestige - domaine Faiveley.pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/caisse-prestige-domaine-faiveley.pdf"
+    },
+    {
+      "id": "faiveley-cadeaux-affaires-2026",
+      "type": "promotion",
+      "titre": "Domaine Faiveley — Cadeaux d'Affaires",
+      "tagline": "4 caisses de 210 à 800 € HT · franco · jusqu'au 15/01/2027",
+      "fournisseur": {
+        "nom": "Domaine Faiveley",
+        "code_vinistoria": "359 · 401F19",
+        "region": "Bourgogne",
+        "meta": "Nuits-Saint-Georges (21) · Domaine depuis 1825"
+      },
+      "cuvees": [
+        {
+          "nom": "Caisse Premiers Crus — 3 bouteilles",
+          "couleur": "Coffret",
+          "prix_ht": 210.0,
+          "note": "Chambolle-Musigny 1er Cru « Aux Beaux Bruns » 2022 · Gevrey-Chambertin 1er Cru « Les Lavaux Saint-Jacques » 2021 · Nuits-Saint-Georges 1er Cru « Les Porêts Saint-Georges » 2019"
+        },
+        {
+          "nom": "Caisse Grands Crus — 3 bouteilles",
+          "couleur": "Coffret",
+          "prix_ht": 565.0,
+          "note": "Corton « Clos des Cortons Faiveley » Grand Cru Monopole 2021 · Latricières-Chambertin Grand Cru 2020 · Clos de Vougeot Grand Cru 2018"
+        },
+        {
+          "nom": "Caisse Verticale Mazis-Chambertin — 3 bouteilles",
+          "couleur": "Coffret",
+          "prix_ht": 610.0,
+          "note": "Mazis-Chambertin Grand Cru 2018, 2017 et 2016"
+        },
+        {
+          "nom": "Caisse Prestige — 6 bouteilles",
+          "couleur": "Coffret",
+          "prix_ht": 800.0,
+          "note": "Corton « Clos des Cortons Faiveley » GC Monopole 2021 · Latricières-Chambertin GC 2020 · Clos de Vougeot GC 2018 · Gevrey-Chambertin 1er Cru « Les Cazetiers » 2018 · Puligny-Montrachet 1er Cru « Champ Gain » 2023 · Meursault 1er Cru « Charmes » 2023"
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix nets par caisse",
+        "description": "Quatre caisses cadeaux, de 3 ou 6 bouteilles, à prix nets.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Tous les vins sont livrés en caisses bois avec suremballage. Livraison à une seule et même adresse en France métropolitaine. Prix hors taxes à la bouteille (75 cl), FRANCO aux mêmes conditions que le tarif professionnel, nets de toute autre remise. En cas de rupture sur un millésime, le domaine s'engage à le remplacer par le millésime suivant disponible."
+      },
+      "validite": {
+        "debut": "2026-11-30",
+        "fin": "2027-01-15",
+        "note": "Valable jusqu'au 15 janvier 2027, sous réserve de disponibilité."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": true,
+        "note": "FRANCO aux mêmes conditions que le tarif professionnel. Livraison à une seule et même adresse en France métropolitaine. Contact : Isabelle Colliat, 03 80 61 04 55."
+      },
+      "notes_commerciales": "La seule offre du catalogue qui court après le 31 décembre : elle tient jusqu'au 15 janvier, ce qui laisse de la marge pour les cadeaux de nouvelle année. Quatre niveaux de prix, de 210 à 800 € HT.",
+      "alertes": [
+        "Valable jusqu'au 15 janvier 2027 — au-delà des autres offres de fin d'année",
+        "Livraison à une seule et même adresse en France métropolitaine",
+        "En cas de rupture sur un millésime, remplacement par le millésime suivant disponible",
+        "Nets de toute autre remise"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Domaine Faiveley - Cadeaux d'affaires 2026.pdf"
+      },
+      "audience": "pro cavistes",
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/domaine-faiveley-cadeaux-d-affaires-2026.pdf"
+    },
+    {
+      "id": "vigouroux-petit-serre-cavistes-2026",
+      "type": "promotion",
+      "titre": "Georges Vigouroux — Le Petit Serre, offre cavistes",
+      "tagline": "11 cartons = 1 offert · 3 drop stops par carton · 15/11 → 31/12",
+      "fournisseur": {
+        "nom": "Georges Vigouroux",
+        "code_vinistoria": "193 · 401V11",
+        "region": "Sud-Ouest",
+        "meta": "Cahors (46) · Famille G. Vigouroux · Malbec français depuis 1887"
+      },
+      "cuvees": [
+        {
+          "nom": "Le Petit Serre 2025 — 75 cl",
+          "appellation": "Cahors",
+          "millesime": "2025",
+          "couleur": "RGE",
+          "pvp_ht": 11.9,
+          "prix_franco_36": 7.88,
+          "prix_franco_72": 7.47,
+          "prix_franco_120": 6.61,
+          "prix_franco_240": 6.26,
+          "conditionnement": "Carton de 6"
+        }
+      ],
+      "mecanique": {
+        "condition": "11 cartons + 1",
+        "description": "11 cartons achetés = 1 carton offert. Et 3 drop stops offerts par carton acheté.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Offre de lancement. Quatre paliers de prix franco selon le volume : 36, 72, 120 et 240 bouteilles."
+      },
+      "validite": {
+        "debut": "2026-11-15",
+        "fin": "2026-12-31",
+        "note": "Offre valable du 15/11/2026 au 31/12/2026."
+      },
+      "target": "cavistes",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": true,
+        "note": "Quatre paliers franco : 36, 72, 120 et 240 bouteilles. Carton de 6."
+      },
+      "notes_commerciales": "Offre de lancement sur Le Petit Serre 2025. Le palier 240 fait tomber le prix à 6,26 € HT contre 7,88 € au premier palier, soit 20 % d'écart — et le 11+1 vient par-dessus.",
+      "alertes": [
+        "Offre de lancement, du 15 novembre au 31 décembre 2026",
+        "Les 3 drop stops sont acquis par carton acheté, pas par commande",
+        "Réservée aux cavistes"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Offre commerciale LE PETIT SERRE 18112026.pdf"
+      },
+      "audience": "cavistes",
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-commerciale-le-petit-serre-18112026.pdf"
+    },
+    {
+      "id": "vigouroux-petit-serre-chr-2026",
+      "type": "promotion",
+      "titre": "Georges Vigouroux — Le Petit Serre, offre CHR",
+      "tagline": "11 cartons = 1 offert · 6 chevalets par carton · 15/11 → 31/12",
+      "fournisseur": {
+        "nom": "Georges Vigouroux",
+        "code_vinistoria": "193 · 401V11",
+        "region": "Sud-Ouest",
+        "meta": "Cahors (46) · Famille G. Vigouroux · Malbec français depuis 1887"
+      },
+      "cuvees": [
+        {
+          "nom": "Le Petit Serre 2025 — 75 cl",
+          "appellation": "Cahors",
+          "millesime": "2025",
+          "couleur": "RGE",
+          "pvp_ht": 11.9,
+          "prix_franco_36": 7.88,
+          "prix_franco_72": 7.47,
+          "prix_franco_120": 6.61,
+          "prix_franco_240": 6.26,
+          "conditionnement": "Carton de 6"
+        }
+      ],
+      "mecanique": {
+        "condition": "11 cartons + 1",
+        "description": "11 cartons achetés = 1 carton offert. Et 6 chevalets de table offerts par carton acheté.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Offre de lancement. Quatre paliers de prix franco selon le volume : 36, 72, 120 et 240 bouteilles."
+      },
+      "validite": {
+        "debut": "2026-11-15",
+        "fin": "2026-12-31",
+        "note": "Offre valable du 15/11/2026 au 31/12/2026."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": true,
+        "note": "Quatre paliers franco : 36, 72, 120 et 240 bouteilles. Carton de 6."
+      },
+      "notes_commerciales": "Même grille de prix et même 11+1 que chez les cavistes ; ici le cadeau est un lot de 6 chevalets de table par carton, qui fait la prescription en salle.",
+      "alertes": [
+        "Offre de lancement, du 15 novembre au 31 décembre 2026",
+        "Les 6 chevalets sont acquis par carton acheté, pas par commande",
+        "Réservée au CHR"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Offre commerciale LE PETIT SERRE 18112026.pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-commerciale-le-petit-serre-18112026.pdf"
+    },
+    {
+      "id": "vigouroux-dry-january-2027",
+      "type": "promotion",
+      "titre": "Georges Vigouroux — Dry January, Malbec Sobre",
+      "tagline": "10 achetées + 2 offertes · sans alcool · 1/12 → 15/01/2027",
+      "fournisseur": {
+        "nom": "Georges Vigouroux",
+        "code_vinistoria": "193 · 401V11",
+        "region": "Sud-Ouest",
+        "meta": "Cahors (46) · Famille G. Vigouroux · Malbec français depuis 1887"
+      },
+      "cuvees": [
+        {
+          "nom": "Opuscule de Haute Serre — Malbec Sobre 2022",
+          "appellation": "Vin de France désalcoolisé",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "degre": "< 0,5 % vol.",
+          "format": "75 cl",
+          "pvc_ht": 18.0,
+          "certification": "HVE · Vegan",
+          "cepage": "100 % Malbec",
+          "note": "Désalcoolisation sous vide à 35 °C, récupération des arômes par adsorption sur résine : plus de 70 % du potentiel aromatique restitué"
+        }
+      ],
+      "mecanique": {
+        "condition": "10+2",
+        "description": "10 bouteilles achetées = 2 bouteilles offertes.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Offre valable du 1er décembre 2026 au 15 janvier 2027, pour l'opération Dry January / Janvier Sobre."
+      },
+      "validite": {
+        "debut": "2026-12-01",
+        "fin": "2027-01-15",
+        "note": "Du 01/12/2026 au 15/01/2027."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Contact : Alyssia Mourlon, 06 87 62 15 97."
+      },
+      "notes_commerciales": "La seule offre du catalogue calée sur le Dry January. Le sans-alcool est le segment qui monte le plus vite en CHR, et un Malbec de Cahors désalcoolisé se défend mieux qu'un assemblage anonyme.",
+      "alertes": [
+        "Offre calée sur janvier — elle survit aux fêtes",
+        "Degré inférieur à 0,5 % vol.",
+        "Potentiel de garde : 3 ans. À servir légèrement frais, 14-15 °C"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Offre Commerciale agents Janvier sobre 2027 Famille G.Vigouroux.pdf"
+      },
+      "audience": "pro cavistes",
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/janvier-sobre-2027-vigouroux.pdf"
+    },
+    {
+      "id": "cazeneuve-offre-pros-2026",
+      "type": "promotion",
+      "titre": "Château Cazeneuve — Offre Pros, cuvées d'Exception",
+      "tagline": "Prix nets · 75 cl et magnums · jusqu'au 31/12",
+      "fournisseur": {
+        "nom": "Château Cazeneuve",
+        "code_vinistoria": "601",
+        "region": "Occitanie",
+        "meta": "Lauret (34) · AOP Pic Saint-Loup"
+      },
+      "cuvees": [
+        {
+          "nom": "Le Causse blanc 2021 et 2022 — 75 cl",
+          "appellation": "AOP Pic Saint-Loup",
+          "couleur": "BLC",
+          "prix_ht": 11.0,
+          "conditionnement": "Carton de 6"
+        },
+        {
+          "nom": "Le Causse rouge 2022 — 75 cl",
+          "appellation": "AOP Pic Saint-Loup",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "prix_ht": 12.5,
+          "conditionnement": "Carton de 6"
+        },
+        {
+          "nom": "Le Causse rouge 2022 — magnum 150 cl",
+          "appellation": "AOP Pic Saint-Loup",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "prix_ht": 25.0
+        },
+        {
+          "nom": "Le Sang du Calvaire 2021 — 75 cl",
+          "appellation": "AOP Pic Saint-Loup",
+          "millesime": "2021",
+          "couleur": "RGE",
+          "prix_ht": 17.5,
+          "conditionnement": "Carton de 6"
+        },
+        {
+          "nom": "Le Sang du Calvaire 2020 et 2021 — magnum 150 cl",
+          "appellation": "AOP Pic Saint-Loup",
+          "couleur": "RGE",
+          "prix_ht": 35.0
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix nets",
+        "description": "Prix nets sur les cuvées d'Exception, en 75 cl et en magnum.",
+        "panachable": null,
+        "cumulable": false,
+        "notes_conditions": "L'offre s'applique pour des ventes par carton de 6 pour les 75 cl."
+      },
+      "validite": {
+        "debut": "2026-11-30",
+        "fin": "2026-12-31",
+        "note": "Offre valable jusqu'au 31 décembre 2026."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Ventes par carton de 6 pour les 75 cl."
+      },
+      "notes_commerciales": "Deux cuvées d'Exception du Pic Saint-Loup, disponibles aussi en magnum : Le Causse en blanc et en rouge, et Le Sang du Calvaire. Les magnums sont exactement au double du prix de la 75 cl — il n'y a donc aucune surprime de format.",
+      "alertes": [
+        "Ventes par carton de 6 pour les 75 cl",
+        "Le Causse blanc est proposé sur deux millésimes, 2021 et 2022",
+        "Le Sang du Calvaire en magnum existe en 2020 et 2021"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/Offre Pros 2026.pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-pros-2026-chateau-cazeneuve.pdf"
+    },
+    {
+      "id": "pardela-lupo-meraviglia-fin-annee-2026",
+      "type": "promotion",
+      "titre": "Pardela Wines — Lupo Meraviglia, offre flash fin d'année",
+      "tagline": "3 coffrets cadeaux offerts dès 60 bouteilles · jusqu'au 31/12",
+      "fournisseur": {
+        "nom": "Pardela Wines",
+        "code_vinistoria": "240 · 401P12",
+        "region": "Vins du Monde",
+        "meta": "Importateur · Vayres (33) · gamme Lupo Meraviglia, Puglia"
+      },
+      "cuvees": [
+        {
+          "nom": "Uno di Uno",
+          "appellation": "Puglia (Italie)",
+          "couleur": "RGE"
+        },
+        {
+          "nom": "Uno di Uno Rosé",
+          "appellation": "Puglia (Italie)",
+          "couleur": "ROS"
+        },
+        {
+          "nom": "Due di Due",
+          "appellation": "Puglia (Italie)",
+          "couleur": "RGE"
+        },
+        {
+          "nom": "Tre di Tre",
+          "appellation": "Puglia (Italie)",
+          "couleur": "RGE"
+        },
+        {
+          "nom": "Coffrets cadeaux 3 bouteilles — OFFERTS",
+          "couleur": "Coffret",
+          "note": "3 coffrets offerts pour toute commande de 60 bouteilles ou plus de la gamme"
+        }
+      ],
+      "mecanique": {
+        "condition": "60 btl = 3 coffrets",
+        "description": "Pour toute commande de 60 bouteilles ou plus de la gamme Lupo Meraviglia, 3 coffrets cadeaux 3 bouteilles offerts.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Coffrets livrés à plat, sur demande, pour permettre un assortiment de vins personnalisé au sein du coffret."
+      },
+      "validite": {
+        "debut": "2026-11-30",
+        "fin": "2026-12-31",
+        "note": "Offre flash valable jusqu'au 31/12/2026."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": null,
+        "note": "Coffrets livrés à plat, sur demande, pour un assortiment personnalisé."
+      },
+      "notes_commerciales": "Les coffrets arrivent à plat et se garnissent à la carte : le caviste compose lui-même l'assortiment selon ce qu'il veut mettre en avant. Soixante bouteilles panachées sur la gamme suffisent à les déclencher.",
+      "alertes": [
+        "Offre flash — jusqu'au 31 décembre 2026",
+        "60 bouteilles minimum, panachables sur l'ensemble de la gamme",
+        "Coffrets livrés à plat sur demande, à garnir soi-même"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/LupoMeraviglia_OffreFinAnnee_PARDELA.jpg"
+      },
+      "audience": "pro cavistes",
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/lupo-meraviglia-offre-fin-annee-pardela.jpg"
+    },
+    {
+      "id": "joseph-perrier-coupe-2026",
+      "type": "promotion",
+      "titre": "Joseph Perrier Kressmann — Champagne à la coupe",
+      "tagline": "4 cuvées Royale · par 36 ou 60 cols · restauration uniquement",
+      "fournisseur": {
+        "nom": "Joseph Perrier Kressmann (JPK)",
+        "code_vinistoria": "550 · 401K04",
+        "region": "Champagne",
+        "meta": "Châlons-en-Champagne · Maison familiale depuis 1825 · HVE 3 et VDC"
+      },
+      "cuvees": [
+        {
+          "nom": "Cuvée Royale Brut",
+          "appellation": "Champagne",
+          "couleur": "EFF",
+          "prix_36_cols": 19.9,
+          "prix_60_cols": 19.2
+        },
+        {
+          "nom": "Cuvée Royale Brut Nature",
+          "appellation": "Champagne",
+          "couleur": "EFF",
+          "prix_36_cols": 21.5,
+          "prix_60_cols": 20.5
+        },
+        {
+          "nom": "Cuvée Royale Blanc de Blancs",
+          "appellation": "Champagne",
+          "couleur": "EFF",
+          "prix_36_cols": 24.9,
+          "prix_60_cols": 23.9
+        },
+        {
+          "nom": "Cuvée Royale Rosé",
+          "appellation": "Champagne",
+          "couleur": "EFF",
+          "prix_36_cols": 24.9,
+          "prix_60_cols": 23.9
+        }
+      ],
+      "mecanique": {
+        "condition": "36 / 60 cols",
+        "description": "Deux paliers de prix par cuvée : par 36 cols, et par 60 cols et plus.",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Codes JPCOUP36 et JPCOUP60. Minimum 36 cols commandés de la cuvée concernée, sans panachage possible. Dédiée exclusivement à la restauration. Non cumulable avec toutes autres remises et avec les prix marchés."
+      },
+      "validite": {
+        "debut": "2026-11-30",
+        "fin": "2026-12-31",
+        "note": "Offre valable jusqu'au 31/12/2026."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": null,
+        "note": "Codes JPCOUP36 et JPCOUP60. Dédiée exclusivement à la restauration."
+      },
+      "notes_commerciales": "Quatre cuvées Royale à prix coupe, de 19,20 à 24,90 € HT. Le palier 60 cols ne fait gagner que 70 centimes à 1 euro : le vrai sujet est le minimum de 36 cols par cuvée, sans panachage.",
+      "alertes": [
+        "Minimum 36 cols de la MÊME cuvée — aucun panachage possible",
+        "Dédiée exclusivement à la restauration",
+        "Non cumulable avec l'offre Q3, les autres remises et les prix marchés",
+        "Codes JPCOUP36 et JPCOUP60 à préciser à la commande"
+      ],
+      "source": {
+        "parsing_method": "parseur-promos",
+        "parsing_date": "2026-11-30T12:00:00Z",
+        "status": "verifie",
+        "fichier": "Promotions/2026-11/2026_JP Offres à la coupe BSA.pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/2026-jp-offres-a-la-coupe-bsa.pdf"
     }
   ],
   "sponsors": [
