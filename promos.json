@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.4",
-    "generated_at": "2026-11-30T12:00:00Z",
-    "promos_count": 83,
+    "version": "3.6",
+    "generated_at": "2026-12-13T19:00:00Z",
+    "promos_count": 87,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.4 (30/11/2026) : +9 promos. Agenda bascule sur decembre 2026 - janvier 2027 - fevrier 2027. Domaine Faiveley x3 : Caisse panachee 6 Premiers Crus 2018 (365 EUR HT), Caisse Prestige 5 Grands Crus 2018 (1 200 EUR HT, CHR haut de gamme, 2 caisses max par client), Cadeaux d Affaires 4 caisses de 210 a 800 EUR HT (jusqu au 15/01/2027). Georges Vigouroux x3 : Le Petit Serre 2025 en 2 cartes par canal (cavistes = 3 drop stops par carton, CHR = 6 chevalets par carton, 11 cartons + 1 offert, grille franco 36/72/120/240) et Dry January 2027 Opuscule de Haute Serre Malbec Sobre desalcoolise en 10+2 (01/12 -> 15/01/2027). Chateau Cazeneuve (fournisseur 601, Pic Saint-Loup) : Offre Pros cuvees d Exception, 75 cl et magnums. Pardela Wines : Lupo Meraviglia, 3 coffrets cadeaux offerts des 60 bouteilles, coffrets livres a plat. Joseph Perrier Kressmann : offres a la coupe BSA, 4 cuvees Royale, paliers 36 et 60 cols, restauration uniquement. Mises a jour : Joseph Perrier Q3 - le 5+1 millesimes est limite aux cuvees Vintage et Josephine (dernier PDF fournisseur, retrait de La Cote a Bras, Le Ciergelot et Les Chalmonts) ; Cheval Quancard Tresors (depart et franco) - barrique neuve siglee offerte des 600 cols panaches, hors coffrets, du 25/11 au 15/12/2026 ; nom fournisseur harmonise sur Joseph Perrier Kressmann (JPK), code 550 - 401K04, pour les 4 cartes concernees. Purgees (fin anterieure au 01/12/2026) : mdcv-coffrets-2026, pardela-fins-de-lots-2026, roseline-ete-indien-chr-caviste-2026, lafage-jeroboam-miraflors-2026, aujoux-beaujolais-nouveau-2026-chr, aujoux-beaujolais-nouveau-2026-grossistes, vinibegood-joubert-beaujolais-nouveau-2026, kundrat-lenoir-masse-11plus1-2026, fournier-vins-au-verre-2026, barrere-promos-nouveautes-automne-2026."
+    "maj_note": "v3.6 (13/12/2026) : +9 promos — Famille Audibert x3 (Jas des Papes 11+1, Clarescur 5+1, Calavon fin de millésime), Domaine des Aspras grossistes (jusqu'au 15/12), Mordorée (jusqu'à 150 bt offertes), Remoissenet offre spéciale HGR décembre, Dourthe CHR et revendeurs, Ulysse Cazabonne Terroirs de grands Riesling d'Allemagne. 5 retirées : Chassenay x3 et Marquestau (expirées les 6 et 11/12), Remoissenet juin 2026 (remplacée par l'édition de décembre). PDF manquants ajoutés au dépôt (13 fichiers déjà cités par le portail). Statut « a_verifier » sur les entrées dont les dates ou certaines mécaniques ne sont pas imprimées."
   },
   "promos": [
     {
@@ -251,82 +251,6 @@
         "fichier": "Promotions/2026-07/OFFRE_DESTOCKAGE_2D_SEMESTRE_2026.pdf",
         "parsing_method": "manual",
         "parsing_date": "2026-07-03T11:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "remoissenet-offre-speciale-2026",
-      "type": "promotion",
-      "titre": "Remoissenet Père & Fils — Offre Spéciale (Bourgogne)",
-      "tagline": "Prix fixes HT · expédition avant le 31/12/2026 · jusqu'à épuisement",
-      "fournisseur": {
-        "nom": "Remoissenet Père & Fils",
-        "code_vinistoria": "378 · 401R17",
-        "region": "Bourgogne",
-        "meta": "Beaune · Producteur de grands vins de Bourgogne"
-      },
-      "cuvees": [
-        {
-          "nom": "Mâcon Villages blanc",
-          "appellation": "Mâcon Villages",
-          "millesime": "2020",
-          "format": "75cl",
-          "couleur": "Blanc",
-          "prix_ht": 8.5
-        },
-        {
-          "nom": "Bourgogne Gamay 'Seigneurie de Posanges'",
-          "appellation": "Bourgogne",
-          "millesime": "2020",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 8.5
-        },
-        {
-          "nom": "Savigny-Lès-Beaune 1er Cru 'Les Lavières'",
-          "appellation": "Savigny-Lès-Beaune 1er Cru",
-          "millesime": "2017",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 24.0,
-          "vin_du_domaine": true
-        },
-        {
-          "nom": "Volnay",
-          "appellation": "Volnay",
-          "millesime": "2017",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 28.5
-        }
-      ],
-      "mecanique": {
-        "condition": "Tarif spécial",
-        "description": "Prix HT fixes par bouteille 75cl.",
-        "panachable": null,
-        "cumulable": false,
-        "notes_conditions": "Tarif applicable pour toute expédition avant le 31/12/2026, jusqu'à épuisement des stocks."
-      },
-      "validite": {
-        "debut": "2026-06-01",
-        "fin": "2026-12-31",
-        "note": "Offre spéciale juin 2026, expédition avant le 31/12/2026."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": false,
-        "note": "Prix € HT / btl 75cl."
-      },
-      "notes_commerciales": "Les vins en gras (Savigny 1er Cru 'Les Lavières') sont les vins du domaine Remoissenet.",
-      "alertes": [
-        "Tarif applicable pour toute expédition avant le 31/12/2026",
-        "Jusqu'à épuisement des stocks"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-07/2_Offre_speciale_HGR_juin_2026.pdf",
-        "parsing_method": "manual",
-        "parsing_date": "2026-07-17T14:00:00Z",
         "status": "auto-parsed"
       }
     },
@@ -1543,202 +1467,6 @@
         "fichier": "Promotions/2026-09/PROMO Tarifs rentrée et fin d'année 2026 - AIKAN.pdf",
         "parsing_method": "parseur-promos",
         "parsing_date": "2026-09-08T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "chassenay-coupe-essentielles-chr-2026",
-      "type": "promotion",
-      "titre": "Champagne Chassenay d'Arce — Offre champagne à la coupe (CHR)",
-      "tagline": "36 = 33+3 · 72 = 64+8 + 5 stoppers + 1 vasque",
-      "fournisseur": {
-        "nom": "Champagne Chassenay d'Arce",
-        "code_vinistoria": "696",
-        "region": "Champagne",
-        "meta": "Ville-sur-Arce (10) · Côte des Bar · Maison de vignerons"
-      },
-      "cuvees": [
-        {
-          "nom": "Cuvée Première",
-          "appellation": "Champagne",
-          "couleur": "EFF",
-          "dosage": "brut",
-          "tarif_pro_ht": 15.75
-        },
-        {
-          "nom": "Sélection Blanche",
-          "appellation": "Champagne",
-          "couleur": "EFF",
-          "dosage": "brut — blanc de blancs",
-          "tarif_pro_ht": 17.6
-        },
-        {
-          "nom": "Cuvée Expression",
-          "appellation": "Champagne",
-          "couleur": "EFF",
-          "dosage": "brut — rosé",
-          "tarif_pro_ht": 16.8
-        },
-        {
-          "nom": "Cuvée Origine",
-          "appellation": "Champagne",
-          "couleur": "EFF",
-          "dosage": "extra-brut"
-        }
-      ],
-      "mecanique": {
-        "condition": "33+3 / 64+8",
-        "description": "36 bouteilles achetées = 33 + 3 offertes. 72 bouteilles achetées = 64 + 8 offertes + 5 bouchons stoppers + 1 vasque offerts.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Panachables avec un minimum de 12 bouteilles par référence. Sur le tarif professionnel."
-      },
-      "validite": {
-        "debut": "2026-10-12",
-        "fin": "2026-12-11"
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Direct maison · franco de port dès 36 bouteilles (sinon port forfaitaire 40 € HT)"
-      },
-      "notes_commerciales": "Offre de fin d'année pour la vente au verre sur les cuvées « Essentielles » de la maison.",
-      "alertes": [
-        "Minimum 12 bouteilles par référence",
-        "Stoppers et vasque offerts au palier 72 bouteilles uniquement"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/tarifs-2026-professionnels-champagne-chassenay-d-arce.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/Champagne Chassenay - Offre champagne à la coupe - Fin d'année 2026 - CHR.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-22T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "chassenay-coupe-confidences-chr-2026",
-      "type": "promotion",
-      "titre": "Champagne Chassenay d'Arce — Confidences à la coupe (CHR)",
-      "tagline": "18,90 € HT dès 36 btl · 17,50 € HT dès 60 btl + stoppers et vasque",
-      "fournisseur": {
-        "nom": "Champagne Chassenay d'Arce",
-        "code_vinistoria": "696",
-        "region": "Champagne",
-        "meta": "Ville-sur-Arce (10) · Côte des Bar · Maison de vignerons"
-      },
-      "cuvees": [
-        {
-          "nom": "Confidences 2014",
-          "appellation": "Champagne",
-          "millesime": "2014",
-          "couleur": "EFF",
-          "dosage": "brut"
-        },
-        {
-          "nom": "Confidences Rosé 2015",
-          "appellation": "Champagne",
-          "millesime": "2015",
-          "couleur": "EFF",
-          "dosage": "brut — rosé"
-        }
-      ],
-      "mecanique": {
-        "condition": "18,90 € / 17,50 € HT",
-        "description": "36 bouteilles achetées = 18,90 € HT au lieu de 27,50 € HT. 60 bouteilles achetées = 17,50 € HT au lieu de 27,50 € HT + 5 bouchons stoppers + 1 vasque offerts.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Panachables avec un minimum de 6 bouteilles par référence. Confidences en coffret par 3 ou sans coffret par 6 : à partir de 6 bouteilles le client choisit, au tarif correspondant."
-      },
-      "validite": {
-        "debut": "2026-10-12",
-        "fin": "2026-12-11"
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Direct maison · franco de port dès 36 bouteilles (sinon port forfaitaire 40 € HT)"
-      },
-      "notes_commerciales": "Cuvées d'exception de la maison, proposées à la coupe à prix très réduit.",
-      "alertes": [
-        "Minimum 6 bouteilles par référence",
-        "Stoppers et vasque offerts au palier 60 bouteilles uniquement"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/tarifs-2026-professionnels-champagne-chassenay-d-arce.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/Champagne Chassenay - Offre champagne à la coupe - Fin d'année 2026 - CHR.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-22T12:00:00Z",
-        "status": "auto-parsed"
-      }
-    },
-    {
-      "id": "chassenay-fin-annee-cavistes-grossistes-2026",
-      "type": "promotion",
-      "audience": "cavistes grossistes",
-      "titre": "Champagne Chassenay d'Arce — Offres de fin d'année (cavistes et grossistes)",
-      "tagline": "Blanc de Noirs · Pinot Blanc · Origine · Confidences · kit caviste 70 ans",
-      "fournisseur": {
-        "nom": "Champagne Chassenay d'Arce",
-        "code_vinistoria": "696",
-        "region": "Champagne",
-        "meta": "Ville-sur-Arce (10) · Côte des Bar · Maison de vignerons"
-      },
-      "cuvees": [
-        {
-          "nom": "Sélection Blanc de Noirs brut",
-          "couleur": "EFF",
-          "mecanique": "120 = 117+3 · 240 = 232+8 · 480 = 462+18"
-        },
-        {
-          "nom": "Pinot Blanc 2016 extra-brut",
-          "couleur": "EFF",
-          "mecanique": "24 = 22+2"
-        },
-        {
-          "nom": "Cuvée Origine extra-brut",
-          "couleur": "EFF",
-          "mecanique": "36 = 30+6"
-        },
-        {
-          "nom": "Confidences 2014 / Confidences Rosé 2015",
-          "couleur": "EFF",
-          "mecanique": "6 = 1 magnum Expression offert · 12 = 6 Origine offertes · 36 = 36 Origine offertes"
-        },
-        {
-          "nom": "Kit caviste 70 ans",
-          "couleur": "—",
-          "mecanique": "30 Première + 30 Sélection Blanche + 12 Expression = 3 magnums Sélection Blanche + 1 kit (100 € HT)"
-        }
-      ],
-      "mecanique": {
-        "condition": "Offres par cuvée",
-        "description": "Mécanique propre à chaque cuvée, sur les tarifs cavistes et grossistes.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Pinot Blanc / Origine : panachables avec un minimum de 12 bouteilles par référence. Confidences : panachables sur la gamme avec un minimum de 6 bouteilles par référence. Kit caviste : 70 kits, 1 seul par client."
-      },
-      "validite": {
-        "debut": "2026-10-12",
-        "fin": "2026-12-11"
-      },
-      "target": "cavistes_grossistes",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Direct maison · franco de port dès 36 bouteilles (sinon port forfaitaire 40 € HT)"
-      },
-      "notes_commerciales": "Opération anniversaire des 70 ans de la maison : 70 kits cavistes pour 70 caves.",
-      "alertes": [
-        "Mécanique différente pour chaque cuvée",
-        "Kit caviste : 70 exemplaires, 1 seul par client"
-      ],
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/tarifs-2026-cavistes-champagne-chassenay-d-arce.pdf",
-      "source": {
-        "fichier": "Promotions/2026-09/Champagne Chassenay - Offres de fin d'année 2026 Cavistes Grossistes.pdf",
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-09-22T12:00:00Z",
         "status": "auto-parsed"
       }
     },
@@ -4637,94 +4365,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/chr-02-11-au-15-12-ok.pdf"
     },
     {
-      "id": "marquestau-cavistes-fin-annee-2026",
-      "type": "promotion",
-      "titre": "Marquestau — Offres cavistes de fin d'année",
-      "tagline": "8 mécaniques · Bas-Armagnac, vins et pruneaux · 6/11 → 6/12",
-      "fournisseur": {
-        "nom": "Domaine Marquestau",
-        "code_vinistoria": "639",
-        "region": "Spiritueux",
-        "meta": "Hontanx (40) · Marquestau & Co · Bas-Armagnac"
-      },
-      "cuvees": [
-        {
-          "nom": "Bas-Armagnac Clandestino, XO et VSOP 70 cl — panachable",
-          "couleur": "Spiritueux",
-          "mecanique": "11+1 + 1 VSOP offert"
-        },
-        {
-          "nom": "Bas-Armagnac XO et VSOP 50 cl — panachable",
-          "couleur": "Spiritueux",
-          "mecanique": "11+1 + 1 VSOP offert"
-        },
-        {
-          "nom": "Coffret 3 bouteilles 20 cl — XO, VSOP et Millésime au choix",
-          "couleur": "Coffret",
-          "mecanique": "−40 % sur le présentoir",
-          "note": "Prix initial du présentoir : 10 € HT"
-        },
-        {
-          "nom": "Vin blanc Copines",
-          "couleur": "BLC",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "Vins Mariette et Martial",
-          "couleur": "Multi",
-          "mecanique": "11+1 sur Martial ou Mariette"
-        },
-        {
-          "nom": "Démognac 33 cl",
-          "couleur": "Spiritueux",
-          "mecanique": "20+4"
-        },
-        {
-          "nom": "Démognac 75 cl",
-          "couleur": "Spiritueux",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "Pruneaux 750 ml",
-          "couleur": "Épicerie",
-          "mecanique": "5+1"
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1 · 20+4 · 5+1",
-        "description": "Huit mécaniques distinctes selon le produit : gratuités de 8,3 % à 20 %, plus une remise de 40 % sur le présentoir de coffrets.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Le panachage est explicitement autorisé sur les armagnacs 70 cl (Clandestino, XO, VSOP) et sur les 50 cl (XO, VSOP). Les deux offres armagnac ajoutent 1 VSOP offert en plus du 11+1."
-      },
-      "validite": {
-        "debut": "2026-11-06",
-        "fin": "2026-12-06",
-        "note": "Du 6 novembre au 6 décembre 2026."
-      },
-      "target": "cavistes",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Offres réservées aux cavistes."
-      },
-      "notes_commerciales": "Le domaine couvre trois rayons d'un coup : armagnac, vins et pruneaux à l'armagnac. Le Démognac 33 cl en 20+4 est la mécanique la plus généreuse du lot.",
-      "alertes": [
-        "Fenêtre courte : un mois seulement, du 6 novembre au 6 décembre",
-        "Les deux offres armagnac cumulent le 11+1 et 1 VSOP offert",
-        "Le présentoir de coffrets est à −40 % (10 € HT au tarif initial)",
-        "Réservé aux cavistes"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-05T12:00:00Z",
-        "status": "verifie",
-        "fichier": "Promotions/2026-11/affiche marquestau produits offres (14)_compressed.pdf"
-      },
-      "audience": "cavistes",
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/affiche-marquestau-produits-offres-14-compressed.pdf"
-    },
-    {
       "id": "dufouleur-millesimes-2020-2026",
       "type": "promotion",
       "titre": "Domaine Dufouleur — Millésimes 2020 au tarif courant",
@@ -7535,6 +7175,1052 @@
         "fichier": "Promotions/2026-11/2026_JP Offres à la coupe BSA.pdf"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/2026-jp-offres-a-la-coupe-bsa.pdf"
+    },
+    {
+      "id": "audibert-jas-des-papes-11plus1-2026",
+      "type": "promotion",
+      "titre": "Le Jas des Papes — rouge 2023 en 11+1",
+      "tagline": "11+1 dès 36 bt · Châteauneuf-du-Pape rouge 2023 · jusqu'au 31/12/2026",
+      "fournisseur": {
+        "nom": "Famille Audibert (Le Jas des Papes, Château de Calavon)",
+        "code_vinistoria": "262",
+        "region": "Rhône",
+        "meta": "Courthézon (84) · Les Vignobles Michel Audibert · Châteauneuf-du-Pape, Coteaux d'Aix, Crozes-Hermitage"
+      },
+      "cuvees": [
+        {
+          "nom": "Le Jas des Papes rouge",
+          "appellation": "Châteauneuf-du-Pape AOP BIO",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Rouge"
+        }
+      ],
+      "mecanique": {
+        "condition": "11+1",
+        "description": "Une bouteille offerte pour 11 achetées, dès 36 bouteilles.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Sur le tarif pro franco HT en vigueur ; la colonne tarifaire correspondant au volume commandé s'applique. Commande panachable avec les autres produits Famille Audibert, la mécanique ne porte que sur le Jas des Papes rouge 2023."
+      },
+      "validite": {
+        "debut": "2026-11-01",
+        "fin": "2026-12-31",
+        "note": "Du 01/11/2026 au 31/12/2026."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": true,
+        "note": "Tarif pro franco HT. Minimum 36 bouteilles."
+      },
+      "notes_commerciales": "Le cru phare de la maison à 8,3 % de remise effective. 255 bouteilles de 2023 en stock VINOM : bon levier pour écouler avant la hausse de janvier (17,60 au palier 120 bt en 2027).",
+      "alertes": [
+        "Mécanique uniquement sur le rouge 2023",
+        "Hausse de tarif au 01/01/2027"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/Offre Jas des Papes CHR & Cavistes.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/audibert-offre-jas-des-papes-chr-cavistes-decembre-2026.pdf"
+    },
+    {
+      "id": "audibert-clarescur-5plus1-2026",
+      "type": "promotion",
+      "titre": "Château de Calavon — Clarescur 2025 en 5+1",
+      "tagline": "5+1 · Clarescur blanc de noirs 2025 · tarif pro franco",
+      "fournisseur": {
+        "nom": "Famille Audibert (Le Jas des Papes, Château de Calavon)",
+        "code_vinistoria": "262",
+        "region": "Provence-Corse",
+        "meta": "Courthézon (84) · Les Vignobles Michel Audibert · Châteauneuf-du-Pape, Coteaux d'Aix, Crozes-Hermitage"
+      },
+      "cuvees": [
+        {
+          "nom": "Clarescur (blanc de noirs)",
+          "appellation": "IGP Méditerranée BIO",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc"
+        }
+      ],
+      "mecanique": {
+        "condition": "5+1",
+        "description": "Une bouteille offerte pour 5 achetées.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Sur le tarif pro franco HT en vigueur. Commande panachable avec les autres produits Famille Audibert, la mécanique ne porte que sur Clarescur 2025."
+      },
+      "validite": {
+        "debut": "2026-12-02",
+        "fin": "2026-12-31",
+        "note": "Dates non imprimées sur le visuel : fin fixée au 31/12/2026 par défaut, à confirmer."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": true,
+        "note": "Tarif pro franco HT."
+      },
+      "notes_commerciales": "Blanc de noirs bio, 6,65 € HT au palier 36 bt (tarif 2027) : 5+1 ramène à environ 5,54 € HT.",
+      "alertes": [
+        "Dates de validité non précisées"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/Offre Clarescur.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/audibert-offre-clarescur-decembre-2026.pdf"
+    },
+    {
+      "id": "audibert-calavon-fin-millesime-2026",
+      "type": "promotion",
+      "titre": "Château de Calavon — fin de millésime (blanc 2023, rouge 2019)",
+      "tagline": "4+2 dès 120 bt · −50 % dès 300 bt · panachable",
+      "fournisseur": {
+        "nom": "Famille Audibert (Le Jas des Papes, Château de Calavon)",
+        "code_vinistoria": "262",
+        "region": "Provence-Corse",
+        "meta": "Courthézon (84) · Les Vignobles Michel Audibert · Châteauneuf-du-Pape, Coteaux d'Aix, Crozes-Hermitage"
+      },
+      "cuvees": [
+        {
+          "nom": "Château de Calavon blanc",
+          "appellation": "AOP Coteaux d'Aix-en-Provence BIO",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc"
+        },
+        {
+          "nom": "Château de Calavon rouge",
+          "appellation": "AOP Coteaux d'Aix-en-Provence BIO",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Rouge"
+        }
+      ],
+      "mecanique": {
+        "condition": "4+2 / −50 %",
+        "description": "Dès 120 bouteilles : 4+2 offertes. Dès 300 bouteilles : −50 %. Panachage possible entre les deux cuvées.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Sur tarif HT départ ou HT franco. Mécanique strictement limitée aux deux cuvées citées."
+      },
+      "validite": {
+        "debut": "2026-12-02",
+        "fin": "2026-12-31",
+        "note": "Fin de millésime, dans la limite des stocks. Dates non imprimées : fin fixée au 31/12/2026 par défaut."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Base tarif départ ou franco."
+      },
+      "notes_commerciales": "Déstockage : −50 % dès 300 bouteilles panachées, à proposer aux comptes à fort débit (vin au verre).",
+      "alertes": [
+        "Dans la limite des stocks",
+        "Dates de validité non précisées"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/Fin de millésime Chateau de Calavon.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/fin-de-millesime-chateau-de-calavon.pdf"
+    },
+    {
+      "id": "aspras-grossistes-fin-annee-2026",
+      "type": "promotion",
+      "titre": "Domaine des Aspras — offre grossistes de fin d'année",
+      "tagline": "Rosés 4+2 · blancs et rouges 5+1 · dès 120 cols · jusqu'au 15/12/2026",
+      "fournisseur": {
+        "nom": "Domaine des Aspras",
+        "code_vinistoria": "613",
+        "region": "Provence-Corse",
+        "meta": "Correns (83) · 1er village bio de France"
+      },
+      "cuvees": [
+        {
+          "nom": "Rosés (toute la gamme)",
+          "couleur": "Rosé",
+          "mecanique": "4+2"
+        },
+        {
+          "nom": "Blancs et rouges (toute la gamme)",
+          "couleur": "Blanc / Rouge",
+          "mecanique": "5+1"
+        }
+      ],
+      "mecanique": {
+        "condition": "4+2 / 5+1",
+        "description": "Rosés : 4 achetées, 2 offertes. Blancs et rouges : 5 achetées, 1 offerte. Dès 120 cols.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Sur le tarif grossistes. Expédition le jour même pour toute commande reçue avant 11h."
+      },
+      "validite": {
+        "debut": "2026-12-01",
+        "fin": "2026-12-15",
+        "note": "Jusqu'au 15/12/2026 inclus."
+      },
+      "target": "grossiste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Tarif grossistes. Minimum 120 cols."
+      },
+      "notes_commerciales": "Offre courte : à pousser cette semaine. 4+2 sur les rosés = 33 % de bouteilles offertes, utile pour préparer la saison.",
+      "alertes": [
+        "Fin le 15/12/2026",
+        "Réservé au circuit grossistes",
+        "Tarif grossistes Aspras non présent dans le dossier Tarifs"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/ASPRAS_ Offre grossistes de fin d’année – 4+2 sur nos rosés et 5+1 sur nos blancs et rouges.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/aspras-offre-grossistes-fin-d-annee-2026.pdf"
+    },
+    {
+      "id": "mordoree-fetes-2026",
+      "type": "promotion",
+      "titre": "Domaine de la Mordorée — jusqu'à 150 bouteilles offertes",
+      "tagline": "10 à 25 % offerts de 120 à 600 bt · CDP, Lirac · jusqu'au 31/12/2026",
+      "fournisseur": {
+        "nom": "Domaine de la Mordorée",
+        "code_vinistoria": "404",
+        "region": "Rhône",
+        "meta": "Tavel (30) · Châteauneuf-du-Pape et Lirac"
+      },
+      "cuvees": [
+        {
+          "nom": "La Reine des Bois",
+          "appellation": "Châteauneuf-du-Pape",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Rouge"
+        },
+        {
+          "nom": "La Dame Voyageuse",
+          "appellation": "Châteauneuf-du-Pape",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Rouge"
+        },
+        {
+          "nom": "La Reine des Bois rouge",
+          "appellation": "Lirac",
+          "millesime": "2021 ou 2022",
+          "format": "75cl",
+          "couleur": "Rouge"
+        },
+        {
+          "nom": "La Dame Rousse",
+          "appellation": "Lirac",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Rouge"
+        },
+        {
+          "nom": "La Reine des Bois blanc",
+          "appellation": "Lirac",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc"
+        }
+      ],
+      "mecanique": {
+        "condition": "108+12 → 450+150",
+        "description": "120 bt livrées = 108 facturées (10 % offerts) ; 240 = 204 (15 %) ; 300 = 246 (18 %) ; 480 = 384 (20 %) ; 600 = 450 (25 %).",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Bouteilles offertes au prorata des cuvées commandées, par cartons de 6."
+      },
+      "validite": {
+        "debut": "2026-12-02",
+        "fin": "2026-12-31",
+        "note": "Livraison avant les fêtes : commande au plus tard le 13/12/2026. Commandes du 14 au 31/12 : expédition début janvier 2027."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Paliers de 120 à 600 bouteilles."
+      },
+      "notes_commerciales": "Les cuvées prestige du domaine, rarement remisées. Le palier 120 bt (10 %) est accessible à une belle cave.",
+      "alertes": [
+        "Commande avant le 13/12 pour une livraison avant Noël",
+        "Après le 13/12 : livraison en janvier 2027"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/MORDOREE_ Une offre privilégiée pour les fêtes _ jusqu’à 150 bouteilles offertes.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/mordoree-offre-privilegiee-fetes-2026.pdf"
+    },
+    {
+      "id": "remoissenet-offre-speciale-decembre-2026",
+      "type": "promotion",
+      "titre": "Remoissenet Père & Fils — Offre spéciale décembre",
+      "tagline": "4 vins à prix spécial · expédition avant le 31/12/2026",
+      "fournisseur": {
+        "nom": "Remoissenet Père & Fils",
+        "code_vinistoria": "378 · 401R17",
+        "region": "Bourgogne",
+        "meta": "Beaune · Producteur de grands vins de Bourgogne"
+      },
+      "cuvees": [
+        {
+          "nom": "Bourgogne blanc Renommée",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_ht": 11.0
+        },
+        {
+          "nom": "Bourgogne Gamay rouge Seigneurie de Posanges",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 8.5
+        },
+        {
+          "nom": "Savigny-lès-Beaune 1er Cru Les Lavières",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 24.0
+        },
+        {
+          "nom": "Volnay",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 28.5
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix nets",
+        "description": "Prix spéciaux HT par bouteille pour toute expédition avant le 31/12/2026.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Jusqu'à épuisement des stocks."
+      },
+      "validite": {
+        "debut": "2026-12-01",
+        "fin": "2026-12-31",
+        "note": "Expédition avant le 31/12/2026, jusqu'à épuisement."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Prix HT à la bouteille de 75 cl."
+      },
+      "notes_commerciales": "Volnay 2017 à 28,50 contre 32,00 au tarif HGR : VINOM en a 29 bt en stock (achetées 32,00).",
+      "alertes": [
+        "Jusqu'à épuisement des stocks"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/REMOISSENET_Offre spéciale HGR décembre 2026.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "verifie"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/remoissenet-offre-speciale-hgr-decembre-2026.pdf"
+    },
+    {
+      "id": "dourthe-offre-chr-fin-2026",
+      "type": "promotion",
+      "titre": "Dourthe — Offre 2026 CHR",
+      "tagline": "Crus bordelais à prix remisés · code DOURTHEC · franco 300 € HT",
+      "fournisseur": {
+        "nom": "Dourthe (C&C France)",
+        "code_vinistoria": "655",
+        "region": "Bordeaux",
+        "meta": "Parempuyre (33) · groupe C&C France (Dourthe, Canard-Duchêne)"
+      },
+      "cuvees": [
+        {
+          "nom": "Château La Garde",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2016",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 21.0,
+          "prix_promo_ht": 16.9
+        },
+        {
+          "nom": "Mosaïque de La Garde (nouveau)",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 11.5
+        },
+        {
+          "nom": "Mosaïque de La Garde blanc (nouveau)",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 11.9
+        },
+        {
+          "nom": "Château Le Boscq Cru Bourgeois",
+          "appellation": "Saint-Estèphe",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 19.5,
+          "prix_promo_ht": 15.9
+        },
+        {
+          "nom": "Héritage de Le Boscq",
+          "appellation": "Saint-Estèphe",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 12.9,
+          "prix_promo_ht": 11.8
+        },
+        {
+          "nom": "Château de Belgrave",
+          "appellation": "Haut-Médoc",
+          "millesime": "2016",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 26.0,
+          "prix_promo_ht": 21.5
+        },
+        {
+          "nom": "Diane de Belgrave",
+          "appellation": "Haut-Médoc",
+          "millesime": "2018",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 11.9,
+          "prix_promo_ht": 9.9
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Cadillac Côtes de Bordeaux",
+          "millesime": "2016",
+          "format": "150cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 11.9
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Cadillac Côtes de Bordeaux",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 6.9
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Loupiac",
+          "millesime": "2018",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_normal_ht": 10.75,
+          "prix_promo_ht": 9.9
+        },
+        {
+          "nom": "Château Grand Barrail Lamarzelle Figeac",
+          "appellation": "Saint-Émilion Grand Cru",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 19.0,
+          "prix_promo_ht": 16.9
+        },
+        {
+          "nom": "Château Teyssier",
+          "appellation": "Montagne-Saint-Émilion",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 10.5,
+          "prix_promo_ht": 9.62
+        },
+        {
+          "nom": "Promesse de Dourthe",
+          "appellation": "Côtes de Bourg",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 5.95,
+          "prix_promo_ht": 4.96
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix remisés · 11+1",
+        "description": "Prix promo HT par bouteille ; mentions 11+1 sur certaines références (visuel).",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Code DOURTHEC. Tarif CHR franco 300 € HT. Non cumulable avec les prix palettes et les autres promotions sur une même référence."
+      },
+      "validite": {
+        "debut": "2026-11-23",
+        "fin": "2026-12-31",
+        "note": "Dates non imprimées (fichier « Q3 », reçu le 23/11/2026) : fin fixée au 31/12/2026 par défaut, à confirmer."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": true,
+        "note": "Franco 300 € HT."
+      },
+      "notes_commerciales": "Belle gamme de crus classés et crus bourgeois avec 15 à 20 % de remise.",
+      "alertes": [
+        "Validité non imprimée",
+        "Références 11+1 et astérisques à confirmer sur le PDF"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/Q3_Dourthe Offre Q3 - CHR.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/dourthe-offre-chr-fin-2026.pdf"
+    },
+    {
+      "id": "dourthe-offre-revendeurs-fin-2026",
+      "type": "promotion",
+      "titre": "Dourthe — Offre 2026 revendeurs",
+      "tagline": "Crus bordelais à prix remisés · étuis offerts · code DOURTHER · franco 300 € HT",
+      "fournisseur": {
+        "nom": "Dourthe (C&C France)",
+        "code_vinistoria": "655",
+        "region": "Bordeaux",
+        "meta": "Parempuyre (33) · groupe C&C France (Dourthe, Canard-Duchêne)"
+      },
+      "cuvees": [
+        {
+          "nom": "Château La Garde",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2016",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 19.5,
+          "prix_promo_ht": 16.9
+        },
+        {
+          "nom": "Mosaïque de La Garde (nouveau)",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 10.9
+        },
+        {
+          "nom": "Mosaïque de La Garde blanc (nouveau)",
+          "appellation": "Pessac-Léognan",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 11.5
+        },
+        {
+          "nom": "Château Le Boscq Cru Bourgeois",
+          "appellation": "Saint-Estèphe",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 17.9,
+          "prix_promo_ht": 15.9
+        },
+        {
+          "nom": "Héritage de Le Boscq",
+          "appellation": "Saint-Estèphe",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 11.95,
+          "prix_promo_ht": 10.95
+        },
+        {
+          "nom": "Château de Belgrave",
+          "appellation": "Haut-Médoc",
+          "millesime": "2016",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 24.0,
+          "prix_promo_ht": 20.0
+        },
+        {
+          "nom": "Diane de Belgrave",
+          "appellation": "Haut-Médoc",
+          "millesime": "2018",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 10.8,
+          "prix_promo_ht": 9.9
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Cadillac Côtes de Bordeaux",
+          "millesime": "2016",
+          "format": "150cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 11.9
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Cadillac Côtes de Bordeaux",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 5.95
+        },
+        {
+          "nom": "Château de Ricaud",
+          "appellation": "Loupiac",
+          "millesime": "2018",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_normal_ht": null,
+          "prix_promo_ht": 9.5
+        },
+        {
+          "nom": "Château Grand Barrail Lamarzelle Figeac",
+          "appellation": "Saint-Émilion Grand Cru",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 17.35,
+          "prix_promo_ht": 15.9
+        },
+        {
+          "nom": "Château Grand Barrail Lamarzelle Figeac",
+          "appellation": "Saint-Émilion Grand Cru",
+          "millesime": "2016",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 19.0,
+          "prix_promo_ht": 15.9
+        },
+        {
+          "nom": "Château Teyssier",
+          "appellation": "Montagne-Saint-Émilion",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 9.5,
+          "prix_promo_ht": 8.7
+        },
+        {
+          "nom": "Château L'Abbaye",
+          "appellation": "Haut-Médoc",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 6.9,
+          "prix_promo_ht": 5.52
+        },
+        {
+          "nom": "Promesse de Dourthe",
+          "appellation": "Côtes de Bourg",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_normal_ht": 5.5,
+          "prix_promo_ht": 4.58
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix remisés · 11+1 · 48+12",
+        "description": "Prix promo HT par bouteille ; 11+1 et 48+12 sur certaines références ; étuis offerts.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Code DOURTHER. Tarif revendeurs franco 300 € HT. Non cumulable avec les prix palettes et les autres promotions sur une même référence."
+      },
+      "validite": {
+        "debut": "2026-11-23",
+        "fin": "2026-12-31",
+        "note": "Dates non imprimées (fichier « Q3 », reçu le 23/11/2026) : fin fixée au 31/12/2026 par défaut, à confirmer."
+      },
+      "target": "caviste",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": true,
+        "note": "Franco 300 € HT."
+      },
+      "notes_commerciales": "Version cavistes de l'offre CHR, avec étuis offerts et Château L'Abbaye 2019 en 48+12.",
+      "alertes": [
+        "Validité non imprimée",
+        "Références 11+1, 48+12 et astérisques à confirmer sur le PDF"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/Q3_Dourthe Offre Q3 - REVENDEURS.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "a_verifier"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/dourthe-offre-revendeurs-fin-2026.pdf"
+    },
+    {
+      "id": "uc-terroirs-riesling-allemagne-2026",
+      "type": "promotion",
+      "titre": "Ulysse Cazabonne — Terroirs de grands Riesling d'Allemagne",
+      "tagline": "4 domaines Moselle & Rheingau · prix nets HT départ Arsac · sauf vente",
+      "fournisseur": {
+        "nom": "Ulysse Cazabonne",
+        "code_vinistoria": "668 · 401B62",
+        "region": "Vins du Monde",
+        "meta": "Margaux (33) · négociant · sélection Allemagne (Moselle, Rheingau)"
+      },
+      "cuvees": [
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Kabinett",
+          "appellation": "Mosel-Saar",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 20",
+          "conditionnement": "CT3",
+          "prix_ht": 62.9
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Kabinett",
+          "appellation": "Mosel-Saar",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 20",
+          "conditionnement": "CT3",
+          "prix_ht": 62.9
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Kabinett",
+          "appellation": "Mosel-Saar",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 20",
+          "conditionnement": "CT3",
+          "prix_ht": 58.7
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Kabinett",
+          "appellation": "Mosel-Saar",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 20",
+          "conditionnement": "CT3",
+          "prix_ht": 55.0
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Grosse Lage",
+          "appellation": "Mosel-Saar",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 12",
+          "conditionnement": "CT3",
+          "prix_ht": 131.4
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Grosse Lage",
+          "appellation": "Mosel-Saar",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 12",
+          "conditionnement": "CT3",
+          "prix_ht": 118.7
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Grosse Lage",
+          "appellation": "Mosel-Saar",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 12",
+          "conditionnement": "CT3",
+          "prix_ht": 112.0
+        },
+        {
+          "domaine": "Domäne Serrig",
+          "nom": "Domäne Serrig Monopol",
+          "appellation": "Mosel-Saar",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "—",
+          "conditionnement": "CT6",
+          "prix_ht": 28.6
+        },
+        {
+          "domaine": "Schloss Johannisberg",
+          "nom": "Schloss Johannisberg Orangelack Kabinett",
+          "appellation": "Rheingau",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 35",
+          "conditionnement": "CT6",
+          "prix_ht": 41.9
+        },
+        {
+          "domaine": "Schloss Johannisberg",
+          "nom": "Schloss Johannisberg Orangelack Kabinett",
+          "appellation": "Rheingau",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 35",
+          "conditionnement": "CT6",
+          "prix_ht": 38.7
+        },
+        {
+          "domaine": "Schloss Johannisberg",
+          "nom": "Schloss Johannisberg Orangelack Kabinett",
+          "appellation": "Rheingau",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 35",
+          "conditionnement": "CT6",
+          "prix_ht": 36.0
+        },
+        {
+          "domaine": "Schloss Johannisberg",
+          "nom": "Schloss Johannisberg Goldlack GG",
+          "appellation": "Rheingau",
+          "millesime": "2022",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 5",
+          "conditionnement": "CT6",
+          "prix_ht": 94.5
+        },
+        {
+          "domaine": "Schloss Johannisberg",
+          "nom": "Schloss Johannisberg Goldlack GG",
+          "appellation": "Rheingau",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 5",
+          "conditionnement": "CT6",
+          "prix_ht": 89.0
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Dry",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2018",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 5",
+          "conditionnement": "CB3",
+          "prix_ht": 45.0
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Dry",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 8",
+          "conditionnement": "CB3",
+          "prix_ht": 45.0
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Dry",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 8",
+          "conditionnement": "CB3",
+          "prix_ht": 42.0
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Kabinett",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 28",
+          "conditionnement": "CB3",
+          "prix_ht": 31.4
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Kabinett",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 28",
+          "conditionnement": "CB3",
+          "prix_ht": 29.0
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Auslese",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2019",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 53",
+          "conditionnement": "CB3",
+          "prix_ht": 47.2
+        },
+        {
+          "domaine": "Dr. Loosen",
+          "nom": "Dr. Loosen Auslese",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 53",
+          "conditionnement": "CB3",
+          "prix_ht": 44.0
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Piesporter Treppchen GG",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 5",
+          "conditionnement": "CT6",
+          "prix_ht": 26.1
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Piesporter Treppchen GG",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 7",
+          "conditionnement": "CT6",
+          "prix_ht": 26.1
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Piesporter Treppchen GG",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 7",
+          "conditionnement": "CT6",
+          "prix_ht": 24.0
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Wintricher Geierslay Kabinett",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2024",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 54",
+          "conditionnement": "CT6",
+          "prix_ht": 14.4
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Wintricher Geierslay Kabinett",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 54",
+          "conditionnement": "CT6",
+          "prix_ht": 12.9
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Brauneberger Juffer Kabinett",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2023",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 42",
+          "conditionnement": "CT6",
+          "prix_ht": 14.0
+        },
+        {
+          "domaine": "Günther Steinmetz",
+          "nom": "Günther Steinmetz Neumagener Rosengärtchen GG",
+          "appellation": "Mosel Bernkastel",
+          "millesime": "2025",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "sucre_g_l": "≈ 6,4",
+          "conditionnement": "CC6",
+          "prix_ht": 31.25
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix nets",
+        "description": "Sélection de 27 Riesling de 4 domaines allemands à prix nets HT, départ chai Arsac.",
+        "panachable": null,
+        "cumulable": false,
+        "notes_conditions": "Sauf vente et sans engagement. Termes de paiement habituels. Conditionnements : CT3 / CT6 (caisse bois), CB3 (carton 3), CC6 (carton 6)."
+      },
+      "validite": {
+        "debut": "2026-12-13",
+        "fin": "2027-02-28",
+        "note": "Aucune date imprimée (sauf vente) : affichée sur trois mois par défaut, comme les autres offres Ulysse Cazabonne."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": false,
+        "note": "Prix nets HT en euros, départ chai Arsac."
+      },
+      "notes_commerciales": "Offre de niche pour cavistes et tables gastronomiques. Points d'entrée : Steinmetz Wintricher Geierslay Kabinett 2025 à 12,90 € HT et Brauneberger Juffer Kabinett 2023 à 14,00 € HT ; vins de prestige : Domäne Serrig Grosse Lage et Schloss Johannisberg Goldlack GG. Le taux de sucre (de 5 à 54 g/L) est la première question du client : il est indiqué pour chaque cuvée.",
+      "alertes": [
+        "Prix départ chai Arsac : transport en sus",
+        "Sauf vente et sans engagement",
+        "Conditionnement par 3 ou 6 selon la cuvée"
+      ],
+      "source": {
+        "fichier": "Promotions/2026-12/ULYSSE_CAZABONNE_OFFRE_Terroirs de Grands Riesling d'Allemagne.pdf",
+        "parsing_method": "ocr-worker + claude",
+        "parsing_date": "2026-12-13T18:00:00Z",
+        "status": "verifie-pdf"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/ulysse-cazabonne-terroirs-de-grands-riesling-d-allemagne.pdf"
     }
   ],
   "sponsors": [
