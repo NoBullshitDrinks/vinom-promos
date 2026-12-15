@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.6",
+    "version": "3.7",
     "generated_at": "2026-12-15T08:00:00Z",
-    "promos_count": 87,
+    "promos_count": 86,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.6 (13/12/2026) : +9 promos — Famille Audibert x3 (Jas des Papes 11+1, Clarescur 5+1, Calavon fin de millésime), Domaine des Aspras grossistes (jusqu'au 15/12), Mordorée (jusqu'à 150 bt offertes), Remoissenet offre spéciale HGR décembre, Dourthe CHR et revendeurs, Ulysse Cazabonne Terroirs de grands Riesling d'Allemagne. 5 retirées : Chassenay x3 et Marquestau (expirées les 6 et 11/12), Remoissenet juin 2026 (remplacée par l'édition de décembre). PDF manquants ajoutés au dépôt (13 fichiers déjà cités par le portail). Statut « a_verifier » sur les entrées dont les dates ou certaines mécaniques ne sont pas imprimées."
+    "maj_note": "v3.7 (15/12/2026) : +0 promo(s) : . 1 retirée(s) : delas-tr48-collection-hermitage-2026."
   },
   "promos": [
     {
@@ -3297,72 +3297,6 @@
       },
       "audience": "pro cavistes",
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/catalogue-promos-0210.pdf"
-    },
-    {
-      "id": "delas-tr48-collection-hermitage-2026",
-      "type": "promotion",
-      "titre": "Delas Frères — TR48 / ER48 Collection Hermitage",
-      "tagline": "2 Bessards + 2 Ligne de Crête = 2 Domaine des Tourettes offertes",
-      "fournisseur": {
-        "nom": "Delas Frères",
-        "code_vinistoria": "401D03",
-        "region": "Rhône",
-        "meta": "Tain-l'Hermitage (26) · Maison du Rhône septentrional"
-      },
-      "cuvees": [
-        {
-          "nom": "Hermitage Les Bessards 2022",
-          "appellation": "AOP Hermitage",
-          "millesime": "2022",
-          "couleur": "RGE",
-          "note": "97-98 James Suckling · 97 Jeb Dunnuck"
-        },
-        {
-          "nom": "Hermitage Ligne de Crête 2022",
-          "appellation": "AOP Hermitage",
-          "millesime": "2022",
-          "couleur": "RGE",
-          "note": "99 Jeb Dunnuck"
-        },
-        {
-          "nom": "Hermitage Domaine des Tourettes 2022 — OFFERTES",
-          "appellation": "AOP Hermitage",
-          "millesime": "2022",
-          "couleur": "RGE",
-          "note": "97 Jeb Dunnuck · 2 bouteilles offertes"
-        }
-      ],
-      "mecanique": {
-        "condition": "2+2 = 2 offertes",
-        "description": "2 Hermitage Les Bessards 2022 + 2 Hermitage Ligne de Crête 2022 achetées = 2 Hermitage Domaine des Tourettes 2022 offertes.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Codes TR48 (CHR / VAE) et ER48 (entreprise). Respect des conditionnements d'origine, des colisages et des CGV."
-      },
-      "validite": {
-        "debut": "2026-09-01",
-        "fin": "2026-12-31",
-        "note": "Tarif entreprise en vigueur, valable jusqu'au 31/12/2026, dans la limite des stocks disponibles, sans préavis."
-      },
-      "target": "chr_b2b",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Respect des conditionnements d'origine et des calibres proposés. Tarif entreprise en vigueur."
-      },
-      "notes_commerciales": "La seule opération Delas sur les Hermitage de garde. Quatre bouteilles achetées en donnent deux de plus : 33 % de gratuité sur les vins les plus chers de la maison.",
-      "alertes": [
-        "Gratuité 33 % — la plus forte du portefeuille Delas",
-        "Respect des conditionnements d'origine et des colisages",
-        "Valable jusqu'au 31/12/2026 dans la limite des stocks"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-10-15T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-10/DELAS FRERES - Offres Commerciales ENT septembre 2026.pdf"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/delas-freres-offres-commerciales-ent-septembre-2026.pdf"
     },
     {
       "id": "delas-tr60-signature-60-2026",
