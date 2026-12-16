@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.7",
-    "generated_at": "2026-12-15T08:00:00Z",
-    "promos_count": 86,
+    "version": "3.8",
+    "generated_at": "2026-12-16T08:00:00Z",
+    "promos_count": 80,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.7 (15/12/2026) : +0 promo(s) : . 1 retirée(s) : delas-tr48-collection-hermitage-2026."
+    "maj_note": "v3.8 (16/12/2026) : +1 promo(s) : pardela-spirits-dry-january-2027. 7 retirée(s) : aspras-grossistes-fin-annee-2026, san-ghjuva-cavistes-450-2026, san-ghjuva-cavistes-850-2026, san-ghjuva-chr-2026, spiribam-effet-de-gamme-cavistes-2026, spiribam-effet-de-gamme-chr-2026, veyret-black-friday-prosecco-2026."
   },
   "promos": [
     {
@@ -3104,109 +3104,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/jpk-offre-bourgogne.pdf"
     },
     {
-      "id": "spiribam-effet-de-gamme-chr-2026",
-      "type": "promotion",
-      "titre": "Spiribam — Effet de Gamme, circuit CHR",
-      "tagline": "7 % dès 12 btl · 12 % dès 36 btl · 1/10 → 15/12",
-      "fournisseur": {
-        "nom": "Spiribam",
-        "code_vinistoria": "711",
-        "region": "Spiritueux",
-        "meta": "Rhums et spiritueux · Maison La Mauny, Rhum J.M, Rhum Clément"
-      },
-      "cuvees": [
-        {
-          "nom": "Ensemble du portefeuille Spiribam",
-          "couleur": "Spiritueux",
-          "note": "Hors produits sous allocation · équivalent bouteille 70 cl"
-        }
-      ],
-      "mecanique": {
-        "condition": "7 % / 12 %",
-        "description": "7 % de remise à partir de 12 bouteilles (EQB 70 cl), 12 % à partir de 36 bouteilles.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Valable sur l'ensemble du portefeuille hors produits sous allocation. Remise calculée sur l'ensemble de la commande, tarif HDHT. Non cumulable sur les offres en cours ni avec les remises 7 % et 12 %."
-      },
-      "validite": {
-        "debut": "2026-10-01",
-        "fin": "2026-12-15",
-        "note": "Du 1er octobre au 15 décembre 2026."
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": null,
-        "note": "Tarif HDHT (hors droits, hors taxes). Document strictement à usage professionnel."
-      },
-      "notes_commerciales": "Remise transverse sur tout le portefeuille : pas de référence imposée, seul le volume compte. Le seuil CHR est très bas — 12 bouteilles suffisent.",
-      "alertes": [
-        "Hors produits sous allocation",
-        "Non cumulable avec les offres en cours ni avec les remises 7 % et 12 %",
-        "Tarif HDHT",
-        "Document strictement à usage professionnel"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-10-15T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-10/EFFET DE GAMME - CHR.pdf"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/effet-de-gamme-chr.pdf"
-    },
-    {
-      "id": "spiribam-effet-de-gamme-cavistes-2026",
-      "type": "promotion",
-      "titre": "Spiribam — Effet de Gamme, circuit caves",
-      "tagline": "7 % dès 42 btl ou 800 € HT · 12 % dès 54 btl ou 1 000 € HT",
-      "fournisseur": {
-        "nom": "Spiribam",
-        "code_vinistoria": "711",
-        "region": "Spiritueux",
-        "meta": "Rhums et spiritueux · Maison La Mauny, Rhum J.M, Rhum Clément"
-      },
-      "cuvees": [
-        {
-          "nom": "Ensemble du portefeuille Spiribam",
-          "couleur": "Spiritueux",
-          "note": "Hors produits sous allocation · équivalent bouteille 70 cl"
-        }
-      ],
-      "mecanique": {
-        "condition": "7 % / 12 %",
-        "description": "7 % dès 42 bouteilles (EQB 70 cl) ou 800 € HT ; 12 % dès 54 bouteilles ou 1 000 € HT.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Valable sur l'ensemble du portefeuille hors produits sous allocation. Remise calculée sur l'ensemble de la commande, tarif HDHT. Non cumulable sur les offres en cours ni avec les remises 7 % et 12 %."
-      },
-      "validite": {
-        "debut": "2026-10-01",
-        "fin": "2026-12-15",
-        "note": "Du 1er octobre au 15 décembre 2026."
-      },
-      "target": "cavistes",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": null,
-        "note": "Tarif HDHT (hors droits, hors taxes). Document strictement à usage professionnel."
-      },
-      "notes_commerciales": "Même logique qu'en CHR mais avec un double seuil : volume OU montant. Le palier en euros est souvent le plus facile à atteindre sur des références premium.",
-      "alertes": [
-        "Hors produits sous allocation",
-        "Non cumulable avec les offres en cours ni avec les remises 7 % et 12 %",
-        "Tarif HDHT",
-        "Document strictement à usage professionnel"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-10-15T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-10/EFFET DE GAMME - CAVES.pdf"
-      },
-      "audience": "cavistes",
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/effet-de-gamme-caves.pdf"
-    },
-    {
       "id": "sba-vins-offres-en-cours-2026",
       "type": "promotion",
       "titre": "SBA Vins — Offres en cours (catalogue du 2 octobre)",
@@ -4053,252 +3950,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offres-fin-d-annee-2026-chr-agents.pdf"
     },
     {
-      "id": "san-ghjuva-cavistes-450-2026",
-      "type": "promotion",
-      "titre": "San Ghjuvà — Foire aux vins cavistes, palier 450 €",
-      "tagline": "Dès 450 € HT franco · kit vitrine offert · 2/11 → 15/12",
-      "fournisseur": {
-        "nom": "Les Vignerons d'Aghione",
-        "code_vinistoria": "242 · 401A20",
-        "region": "Provence-Corse",
-        "meta": "Ghisonaccia (2B) · marque San Ghjuvà · vignerons passionnés depuis 1975"
-      },
-      "cuvees": [
-        {
-          "nom": "RISERVA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TERRA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TRIMÀ — Brut, Russe, Muscatu, Muscatu Rosé, Sans Alcool",
-          "appellation": "Effervescents",
-          "couleur": "EFF",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "ARMUNIA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "ISULA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "TENDANCE — blanc et rosé",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "4+2"
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1 · 5+1 · 4+2",
-        "description": "11+1 sur Riserva, Terra et Trimà · 5+1 sur Armunia et Isula · 4+2 sur Tendance. Déclenchement dès 450 € HT franco.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Référencement au choix sur l'ensemble de la gamme. Minimum : 2 rouges dont 1 AOP, 2 blancs, 3 effervescents — au moins 6 bouteilles par référence."
-      },
-      "validite": {
-        "debut": "2026-11-02",
-        "fin": "2026-12-15",
-        "note": "Du 2 novembre au 15 décembre 2026 — offres prolongées par le domaine le 02/11."
-      },
-      "target": "cavistes",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Franco dès 450 € HT. PLV dans la limite des stocks disponibles."
-      },
-      "notes_commerciales": "Palier d'entrée de la foire aux vins corse : 450 € HT suffisent à déclencher les trois mécaniques de gratuité et le kit vitrine complet.",
-      "alertes": [
-        "Minimum 6 bouteilles par référence",
-        "Référencement imposé : 2 rouges dont 1 AOP, 2 blancs, 3 effervescents",
-        "PLV dans la limite des stocks disponibles",
-        "Réservé aux cavistes"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-05T12:00:00Z",
-        "status": "verifie",
-        "fichier": "Promotions/2026-11/CAVISTES 02-11 AU 15-12 OK.pdf"
-      },
-      "audience": "cavistes",
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/cavistes-02-11-au-15-12-ok.pdf"
-    },
-    {
-      "id": "san-ghjuva-cavistes-850-2026",
-      "type": "promotion",
-      "titre": "San Ghjuvà — Foire aux vins cavistes, palier 850 €",
-      "tagline": "Dès 850 € HT franco · kit animation + 18 bouteilles offertes",
-      "fournisseur": {
-        "nom": "Les Vignerons d'Aghione",
-        "code_vinistoria": "242 · 401A20",
-        "region": "Provence-Corse",
-        "meta": "Ghisonaccia (2B) · marque San Ghjuvà · vignerons passionnés depuis 1975"
-      },
-      "cuvees": [
-        {
-          "nom": "RISERVA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TERRA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TRIMÀ — Brut, Russe, Muscatu, Muscatu Rosé, Sans Alcool",
-          "appellation": "Effervescents",
-          "couleur": "EFF",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "ARMUNIA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "ISULA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "TENDANCE — blanc et rosé",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "4+2"
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1 · 5+1 · 4+2 + 18 btl",
-        "description": "11+1 sur Riserva, Terra et Trimà · 5+1 sur Armunia et Isula · 4+2 sur Tendance. Déclenchement dès 850 € HT franco, avec 18 bouteilles de dégustation offertes en plus.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Référencement au choix sur l'ensemble de la gamme. Minimum : 2 rouges dont 1 AOP, 2 blancs, 3 effervescents — au moins 6 bouteilles par référence. Les 18 bouteilles offertes se répartissent sur 3 références au choix."
-      },
-      "validite": {
-        "debut": "2026-11-02",
-        "fin": "2026-12-15",
-        "note": "Du 2 novembre au 15 décembre 2026 — offres prolongées par le domaine le 02/11."
-      },
-      "target": "cavistes",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Franco dès 850 € HT. PLV dans la limite des stocks disponibles."
-      },
-      "notes_commerciales": "Même mécanique de gratuité que le palier 450 €, mais avec le kit animation complet et surtout 18 bouteilles de dégustation offertes sur 3 références au choix.",
-      "alertes": [
-        "Minimum 6 bouteilles par référence",
-        "Les 18 bouteilles offertes se répartissent sur 3 références au choix",
-        "PLV dans la limite des stocks disponibles",
-        "Réservé aux cavistes"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-05T12:00:00Z",
-        "status": "verifie",
-        "fichier": "Promotions/2026-11/CAVISTES 02-11 AU 15-12 OK.pdf"
-      },
-      "audience": "cavistes",
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/cavistes-02-11-au-15-12-ok.pdf"
-    },
-    {
-      "id": "san-ghjuva-chr-2026",
-      "type": "promotion",
-      "titre": "San Ghjuvà — Offre pro CHR, mise en place au verre",
-      "tagline": "Dès 450 € HT franco · 100 chevalets de table offerts",
-      "fournisseur": {
-        "nom": "Les Vignerons d'Aghione",
-        "code_vinistoria": "242 · 401A20",
-        "region": "Provence-Corse",
-        "meta": "Ghisonaccia (2B) · marque San Ghjuvà · vignerons passionnés depuis 1975"
-      },
-      "cuvees": [
-        {
-          "nom": "RISERVA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TERRA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "TRIMÀ — Brut, Russe, Muscatu, Muscatu Rosé, Sans Alcool",
-          "appellation": "Effervescents",
-          "couleur": "EFF",
-          "mecanique": "11+1"
-        },
-        {
-          "nom": "ARMUNIA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "ISULA — blanc, rosé et rouge",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "5+1"
-        },
-        {
-          "nom": "TENDANCE — blanc et rosé",
-          "appellation": "Île de Beauté",
-          "couleur": "Multi",
-          "mecanique": "4+2"
-        }
-      ],
-      "mecanique": {
-        "condition": "11+1 · 5+1 · 4+2",
-        "description": "11+1 sur Riserva, Terra et Trimà · 5+1 sur Armunia et Isula · 4+2 sur Tendance. Déclenchement dès 450 € HT franco sur l'ensemble de la gamme San Ghjuvà.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Offre spéciale mise en place au verre. PLV dans la limite des stocks disponibles."
-      },
-      "validite": {
-        "debut": "2026-11-02",
-        "fin": "2026-12-15",
-        "note": "Du 2 novembre au 15 décembre 2026 — offres prolongées par le domaine le 02/11."
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": true,
-        "note": "Franco dès 450 € HT sur l'ensemble de la gamme San Ghjuvà."
-      },
-      "notes_commerciales": "Offre pensée pour le service au verre : 100 chevalets de table offerts, à poser directement en salle pour valoriser la carte.",
-      "alertes": [
-        "PLV dans la limite des stocks disponibles",
-        "Les 100 chevalets sont le vrai levier : ils font le travail de prescription en salle"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-05T12:00:00Z",
-        "status": "verifie",
-        "fichier": "Promotions/2026-11/CHR 02-11 AU 15-12 OK.pdf"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/chr-02-11-au-15-12-ok.pdf"
-    },
-    {
       "id": "dufouleur-millesimes-2020-2026",
       "type": "promotion",
       "titre": "Domaine Dufouleur — Millésimes 2020 au tarif courant",
@@ -4445,63 +4096,6 @@
         "fichier": "Promotions/2026-11/CandC Offres de fin d'année – Champagne Thiénot, Bourgogne & Bordeaux.pdf"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/dufouleur-offre-bourgogne-fin-d-annee-2026.pdf"
-    },
-    {
-      "id": "veyret-black-friday-prosecco-2026",
-      "type": "promotion",
-      "titre": "Veyret Latour — Black Friday, Prosecco Fonte",
-      "tagline": "4,40 € HT au lieu de 5,40 € · franco 120 bouteilles",
-      "fournisseur": {
-        "nom": "Veyret Latour",
-        "code_vinistoria": "507 · 401V30",
-        "region": "Bordeaux",
-        "meta": "Le Bouscat (33) · Société Veyret Latour · négociant"
-      },
-      "cuvees": [
-        {
-          "nom": "Fonte Prosecco DOC Extra Dry",
-          "appellation": "Prosecco DOC",
-          "couleur": "EFF",
-          "cepage": "Glera",
-          "region_vin": "Vénétie",
-          "degre": "11 % vol.",
-          "prix_ht": 5.4,
-          "prix_promo_ht": 4.4,
-          "conditionnement": "Carton de 6",
-          "note": "Méthode Charmat · service 8-10 °C · palette 420 cols"
-        }
-      ],
-      "mecanique": {
-        "condition": "4,40 € HT",
-        "description": "Prix Black Friday à 4,40 € HT l'unité, contre 5,40 € HT au tarif de fin d'année.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Franco 120 bouteilles. Conditionnement carton de 6. Palette complète : 420 cols."
-      },
-      "validite": {
-        "debut": "2026-11-19",
-        "fin": "2026-12-15",
-        "note": "Opération Black Friday, prolongée jusqu'à la mi-décembre 2026."
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_fournisseur",
-        "franco": true,
-        "note": "Franco 120 bouteilles. Carton de 6, palette 420 cols."
-      },
-      "notes_commerciales": "Un euro de moins que le tarif de la sélection de fin d'année, sur la même référence : c'est la bulle d'appel la moins chère du catalogue pour les fêtes.",
-      "alertes": [
-        "Franco à 120 bouteilles — nettement plus haut que les 48 de la sélection fin d'année",
-        "Même référence que le Prosecco Fonte de la sélection Veyret Latour, à 5,40 €",
-        "Opération Black Friday, durée limitée"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-19T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-11/OFFRE BLACK FRIDAY 2026 CHR.pdf"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-black-friday-2026-chr.pdf"
     },
     {
       "id": "leoube-fetes-chr-2026",
@@ -7270,61 +6864,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/fin-de-millesime-chateau-de-calavon.pdf"
     },
     {
-      "id": "aspras-grossistes-fin-annee-2026",
-      "type": "promotion",
-      "titre": "Domaine des Aspras — offre grossistes de fin d'année",
-      "tagline": "Rosés 4+2 · blancs et rouges 5+1 · dès 120 cols · jusqu'au 15/12/2026",
-      "fournisseur": {
-        "nom": "Domaine des Aspras",
-        "code_vinistoria": "613",
-        "region": "Provence-Corse",
-        "meta": "Correns (83) · 1er village bio de France"
-      },
-      "cuvees": [
-        {
-          "nom": "Rosés (toute la gamme)",
-          "couleur": "Rosé",
-          "mecanique": "4+2"
-        },
-        {
-          "nom": "Blancs et rouges (toute la gamme)",
-          "couleur": "Blanc / Rouge",
-          "mecanique": "5+1"
-        }
-      ],
-      "mecanique": {
-        "condition": "4+2 / 5+1",
-        "description": "Rosés : 4 achetées, 2 offertes. Blancs et rouges : 5 achetées, 1 offerte. Dès 120 cols.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Sur le tarif grossistes. Expédition le jour même pour toute commande reçue avant 11h."
-      },
-      "validite": {
-        "debut": "2026-12-01",
-        "fin": "2026-12-15",
-        "note": "Jusqu'au 15/12/2026 inclus."
-      },
-      "target": "grossiste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Tarif grossistes. Minimum 120 cols."
-      },
-      "notes_commerciales": "Offre courte : à pousser cette semaine. 4+2 sur les rosés = 33 % de bouteilles offertes, utile pour préparer la saison.",
-      "alertes": [
-        "Fin le 15/12/2026",
-        "Réservé au circuit grossistes",
-        "Tarif grossistes Aspras non présent dans le dossier Tarifs"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-12/ASPRAS_ Offre grossistes de fin d’année – 4+2 sur nos rosés et 5+1 sur nos blancs et rouges.pdf",
-        "parsing_method": "claude",
-        "parsing_date": "2026-12-13T18:00:00Z",
-        "status": "a_verifier"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/aspras-offre-grossistes-fin-d-annee-2026.pdf"
-    },
-    {
       "id": "mordoree-fetes-2026",
       "type": "promotion",
       "titre": "Domaine de la Mordorée — jusqu'à 150 bouteilles offertes",
@@ -8155,6 +7694,81 @@
         "status": "verifie-pdf"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/ulysse-cazabonne-terroirs-de-grands-riesling-d-allemagne.pdf"
+    },
+    {
+      "id": "pardela-spirits-dry-january-2027",
+      "type": "promotion",
+      "titre": "Pardela Spirits — Dry January, sans alcool",
+      "tagline": "5+1 sur YU NO et Verjus Léonce · 11+1 panachable Silvio Carta 0 % · 1/01 → 31/01/2027",
+      "fournisseur": {
+        "nom": "Pardela Spirits",
+        "code_vinistoria": "240",
+        "region": "Spiritueux",
+        "meta": "Importateur · Vayres (33) · spiritueux et sans-alcool"
+      },
+      "cuvees": [
+        {
+          "nom": "YU NO — gin sans alcool au yuzu, 70 cl",
+          "couleur": "SPI",
+          "degre": "0 %",
+          "mecanique": "5+1 par référence"
+        },
+        {
+          "nom": "Verjus Léonce — verjus bio du Roussillon (Mas Janeil)",
+          "couleur": "SPI",
+          "degre": "0 %",
+          "mecanique": "5+1 par référence"
+        },
+        {
+          "nom": "Boizero (Silvio Carta), 70 cl",
+          "couleur": "SPI",
+          "degre": "0 %",
+          "mecanique": "11+1 panachable"
+        },
+        {
+          "nom": "Limonello 0 % (Silvio Carta), 50 cl",
+          "couleur": "SPI",
+          "degre": "0 %",
+          "mecanique": "11+1 panachable"
+        },
+        {
+          "nom": "Aspide Spritz Analcolico (Silvio Carta), 1 L",
+          "couleur": "SPI",
+          "degre": "0 %",
+          "mecanique": "11+1 panachable"
+        }
+      ],
+      "mecanique": {
+        "condition": "5+1 · 11+1",
+        "description": "Offre 5+1 : 5 bouteilles achetées, la 6e offerte, par référence, sur YU NO et le Verjus Léonce. Offre 11+1 : 11 bouteilles achetées, la 12e offerte, panachable entre Boizero, Limonello 0 % et Aspide Spritz.",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "5+1 par référence (non panachable) sur YU NO et Verjus Léonce ; 11+1 panachable sur Boizero, Limonello 0 % et Aspide Spritz Analcolico. Dans la limite des stocks disponibles ; CGV Pardela."
+      },
+      "validite": {
+        "debut": "2027-01-01",
+        "fin": "2027-01-31",
+        "note": "Période de validité imprimée : du 01/01/2027 au 31/01/2027."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": null,
+        "note": "Commandes : chd@pardelawines.com · 05 57 55 12 20. Prix non communiqués dans l'offre."
+      },
+      "notes_commerciales": "Offre pensée pour le Dry January, à préparer dès décembre pour être en rayon et à la carte le 1er janvier. Le 11+1 panachable permet de tester la gamme Silvio Carta 0 % (alternative au gin, Spritz 0 %, Limonello) sans risque ; YU NO est la version 0 % du YU Gin.",
+      "alertes": [
+        "Valable du 1er au 31 janvier 2027 uniquement — à anticiper en décembre",
+        "5+1 par référence sur YU NO et Verjus Léonce (non panachable)",
+        "Prix non indiqués dans l'offre : à demander à Pardela"
+      ],
+      "source": {
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-16T09:45:00Z",
+        "status": "verifie",
+        "fichier": "Newsletter Pardela Spirits « Vos offres Dry January sont là ! » du 15/12/2026, transférée par Olivier Mouton (corps du courriel, sans pièce jointe)"
+      },
+      "audience": "pro cavistes"
     }
   ],
   "sponsors": [
