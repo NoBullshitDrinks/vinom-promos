@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.9",
-    "generated_at": "2026-12-23T08:00:00Z",
-    "promos_count": 73,
+    "version": "3.10",
+    "generated_at": "2026-12-25T08:00:00Z",
+    "promos_count": 72,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.9 (21/12/2026) : +0 promo(s) : . 7 retirée(s) : giraud-offre-caviste-2026, giraud-offre-restaurant-2026, giraud-service-au-verre-2026, uvc-collet-pierre-noire-cavistes-2026, uvc-collet-pierre-noire-chr-2026, uvc-offres-fin-annee-2026, uvc-temps-forts-oct-dec-2026."
+    "maj_note": "v3.10 (25/12/2026) : +1 promo(s) : remoissenet-offre-speciale-janvier-2027. 2 retirée(s) : devillard-sept-dec-2026, remoissenet-offre-speciale-decembre-2026."
   },
   "promos": [
     {
@@ -5245,75 +5245,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/offre-cuvees-prestige-cavistes-chr-b2b-2026.pdf"
     },
     {
-      "id": "devillard-sept-dec-2026",
-      "type": "promotion",
-      "titre": "Amaury et Aurore Devillard — Offre septembre-décembre",
-      "tagline": "Le Renard et Château de Chamirey · jusqu'au 23/12",
-      "fournisseur": {
-        "nom": "Amaury et Aurore Devillard",
-        "code_vinistoria": "684 · 401D31",
-        "region": "Bourgogne",
-        "meta": "Mercurey (71)"
-      },
-      "cuvees": [
-        {
-          "nom": "Le Renard — Coteaux Bourguignons 2023",
-          "appellation": "AOP Coteaux Bourguignons",
-          "millesime": "2023",
-          "couleur": "RGE",
-          "mecanique": "30+6 ou 45+15",
-          "prix_36": 9.0,
-          "net_36": 7.5,
-          "prix_60": 8.4,
-          "net_60": 6.3
-        },
-        {
-          "nom": "Château de Chamirey — Mercurey 1er Cru « Clos l'Évêque » 2023",
-          "appellation": "AOP Mercurey 1er Cru",
-          "millesime": "2023",
-          "couleur": "RGE",
-          "mecanique": "11+1, 32+4 ou 50+10",
-          "prix_12": 25.7,
-          "net_12": 23.56,
-          "prix_36": 24.3,
-          "net_36": 21.6,
-          "prix_60": 23.7,
-          "net_60": 19.75
-        }
-      ],
-      "mecanique": {
-        "condition": "30+6 · 45+15 · 11+1 · 32+4 · 50+10",
-        "description": "Paliers croisés prix et gratuité : plus la quantité monte, plus le tarif baisse ET plus la gratuité augmente.",
-        "panachable": false,
-        "cumulable": false,
-        "notes_conditions": "Offre valable pour toute expédition faite avant le 23 décembre 2026, dans la limite des stocks disponibles."
-      },
-      "validite": {
-        "debut": "2026-09-14",
-        "fin": "2026-12-23",
-        "note": "Du 14/09/2026 au 23/12/2026 — expédition avant le 23 décembre."
-      },
-      "target": "chr_caviste",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Offre valable pour toute expédition faite avant le 23 décembre 2026."
-      },
-      "notes_commerciales": "Mécanique inhabituelle et très efficace : le tarif baisse ET la gratuité monte à chaque palier. Sur Le Renard, passer de 36 à 60 bouteilles fait tomber le prix unitaire réel de 7,50 € à 6,30 €, soit −16 %.",
-      "alertes": [
-        "Date butoir ferme : expédition avant le 23 décembre 2026",
-        "Les paliers cumulent baisse de tarif et hausse de gratuité",
-        "Dans la limite des stocks disponibles"
-      ],
-      "source": {
-        "parsing_method": "parseur-promos",
-        "parsing_date": "2026-11-19T12:00:00Z",
-        "status": "verifie-pdf",
-        "fichier": "Promotions/2026-11/DEVILLARD_offre sept-dec 2026.pdf"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/devillard-offre-sept-dec-2026.pdf"
-    },
-    {
       "id": "drouhin-offre-commerciale-2026",
       "type": "promotion",
       "titre": "Joseph Drouhin — Offre commerciale",
@@ -6533,77 +6464,6 @@
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/mordoree-offre-privilegiee-fetes-2026.pdf"
     },
     {
-      "id": "remoissenet-offre-speciale-decembre-2026",
-      "type": "promotion",
-      "titre": "Remoissenet Père & Fils — Offre spéciale décembre",
-      "tagline": "4 vins à prix spécial · expédition avant le 31/12/2026",
-      "fournisseur": {
-        "nom": "Remoissenet Père & Fils",
-        "code_vinistoria": "378 · 401R17",
-        "region": "Bourgogne",
-        "meta": "Beaune · Producteur de grands vins de Bourgogne"
-      },
-      "cuvees": [
-        {
-          "nom": "Bourgogne blanc Renommée",
-          "millesime": "2021",
-          "format": "75cl",
-          "couleur": "Blanc",
-          "prix_ht": 11.0
-        },
-        {
-          "nom": "Bourgogne Gamay rouge Seigneurie de Posanges",
-          "millesime": "2020",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 8.5
-        },
-        {
-          "nom": "Savigny-lès-Beaune 1er Cru Les Lavières",
-          "millesime": "2017",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 24.0
-        },
-        {
-          "nom": "Volnay",
-          "millesime": "2017",
-          "format": "75cl",
-          "couleur": "Rouge",
-          "prix_ht": 28.5
-        }
-      ],
-      "mecanique": {
-        "condition": "Prix nets",
-        "description": "Prix spéciaux HT par bouteille pour toute expédition avant le 31/12/2026.",
-        "panachable": true,
-        "cumulable": false,
-        "notes_conditions": "Jusqu'à épuisement des stocks."
-      },
-      "validite": {
-        "debut": "2026-12-01",
-        "fin": "2026-12-31",
-        "note": "Expédition avant le 31/12/2026, jusqu'à épuisement."
-      },
-      "target": "chr",
-      "logistique": {
-        "origine": "direct_domaine",
-        "franco": null,
-        "note": "Prix HT à la bouteille de 75 cl."
-      },
-      "notes_commerciales": "Volnay 2017 à 28,50 contre 32,00 au tarif HGR : VINOM en a 29 bt en stock (achetées 32,00).",
-      "alertes": [
-        "Jusqu'à épuisement des stocks"
-      ],
-      "source": {
-        "fichier": "Promotions/2026-12/REMOISSENET_Offre spéciale HGR décembre 2026.pdf",
-        "parsing_method": "claude",
-        "parsing_date": "2026-12-13T18:00:00Z",
-        "status": "verifie"
-      },
-      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/remoissenet-offre-speciale-hgr-decembre-2026.pdf"
-    },
-    {
       "id": "dourthe-offre-chr-fin-2026",
       "type": "promotion",
       "titre": "Dourthe — Offre 2026 CHR",
@@ -7359,6 +7219,78 @@
         "fichier": "Newsletter Pardela Spirits « Vos offres Dry January sont là ! » du 15/12/2026, transférée par Olivier Mouton (corps du courriel, sans pièce jointe)"
       },
       "audience": "pro cavistes"
+    },
+    {
+      "id": "remoissenet-offre-speciale-janvier-2027",
+      "type": "promotion",
+      "titre": "Remoissenet Père & Fils — Offre spéciale janvier 2027",
+      "tagline": "4 vins à prix spécial · expédition avant le 31/12/2027 · jusqu'à épuisement",
+      "fournisseur": {
+        "nom": "Remoissenet Père & Fils",
+        "code_vinistoria": "378 · 401R17",
+        "region": "Bourgogne",
+        "meta": "Beaune · Producteur de grands vins de Bourgogne"
+      },
+      "cuvees": [
+        {
+          "nom": "Bourgogne blanc Renommée",
+          "millesime": "2021",
+          "format": "75cl",
+          "couleur": "Blanc",
+          "prix_ht": 11.0
+        },
+        {
+          "nom": "Bourgogne Gamay rouge Seigneurie de Posanges",
+          "millesime": "2020",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 8.5
+        },
+        {
+          "nom": "Savigny-lès-Beaune 1er Cru Les Lavières",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 24.0
+        },
+        {
+          "nom": "Volnay",
+          "millesime": "2017",
+          "format": "75cl",
+          "couleur": "Rouge",
+          "prix_ht": 28.5
+        }
+      ],
+      "mecanique": {
+        "condition": "Prix nets",
+        "description": "Prix spéciaux HT par bouteille de 75 cl pour toute expédition avant le 31/12/2027 (offre de janvier 2027, annule et remplace l'offre de décembre).",
+        "panachable": true,
+        "cumulable": false,
+        "notes_conditions": "Offre valable jusqu'à épuisement des stocks."
+      },
+      "validite": {
+        "debut": "2026-12-23",
+        "fin": "2027-12-31",
+        "note": "Offre datée du 22/12/2026 : expédition avant le 31/12/2027, jusqu'à épuisement. Maison fermée du 23/12/2026 au 04/01/2027."
+      },
+      "target": "chr",
+      "logistique": {
+        "origine": "direct_domaine",
+        "franco": null,
+        "note": "Prix HT à la bouteille de 75 cl."
+      },
+      "notes_commerciales": "Mêmes 4 vins et mêmes prix que l'offre de décembre. Tarif HGR 2027 : Bourgogne blanc Renommée 12,00, Gamay Posanges 9,50, Savigny 1er Cru Les Lavières 26,50, Volnay 32,00. VINOM a 29 bt de Volnay 2017 en stock (export du 23/12).",
+      "alertes": [
+        "Jusqu'à épuisement des stocks",
+        "Remoissenet fermé du 23/12/2026 au 04/01/2027"
+      ],
+      "source": {
+        "fichier": "VINOM PROMOS TEMP/Traité/REMOISSENET_Offre speciale HGR janvier 2027_20261223.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-25T09:45:00Z",
+        "status": "verifie"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/remoissenet-offre-speciale-hgr-janvier-2027.pdf"
     }
   ],
   "sponsors": [
