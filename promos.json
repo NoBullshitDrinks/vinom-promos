@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": "3.10",
-    "generated_at": "2026-12-29T08:00:00Z",
-    "promos_count": 72,
+    "version": "3.11",
+    "generated_at": "2026-12-30T08:00:00Z",
+    "promos_count": 73,
     "schema_doc": "promos_schema.md",
-    "maj_note": "v3.10 (25/12/2026) : +1 promo(s) : remoissenet-offre-speciale-janvier-2027. 2 retirée(s) : devillard-sept-dec-2026, remoissenet-offre-speciale-decembre-2026."
+    "maj_note": "v3.11 (30/12/2026) : +1 promo(s) : advini-promo-janvier-fevrier-2027."
   },
   "promos": [
     {
@@ -7291,6 +7291,176 @@
         "status": "verifie"
       },
       "pdf": "https://nobullshitdrinks.github.io/vinom-promos/remoissenet-offre-speciale-hgr-janvier-2027.pdf"
+    },
+    {
+      "id": "advini-promo-janvier-fevrier-2027",
+      "type": "promotion",
+      "titre": "AdVini — Promotions janvier-février 2027",
+      "tagline": "5 maisons · 12 cuvées · 11+1 dès 36 cols, 5+1 dès 120 cols",
+      "fournisseur": {
+        "nom": "AdVini",
+        "code_vinistoria": "282 · 401A25",
+        "region": "Multi-régions",
+        "meta": "Saint-Félix-de-Lodez (34) · Cazes, Jeanjean, Gassier, Laroche, Champy"
+      },
+      "cuvees": [
+        {
+          "nom": "Samso (Cinsault)",
+          "appellation": "IGP Côtes Catalanes",
+          "millesime": "2025",
+          "couleur": "RGE",
+          "prix_normal_ht": 6.8,
+          "prix_promo_ht": 6.23,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Maison Cazes · tarif 60 cols 6,50 € → 5,96 € (11+1) · 120 cols 6,25 € en 5+1 → 5,21 €",
+          "bio": true
+        },
+        {
+          "nom": "Rolle In Stone (Vermentino)",
+          "appellation": "IGP Côtes Catalanes",
+          "millesime": "2025",
+          "couleur": "BLC",
+          "prix_normal_ht": 6.8,
+          "prix_promo_ht": 6.23,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Maison Cazes · tarif 60 cols 6,50 € → 5,96 € (11+1) · 120 cols 6,25 € en 5+1 → 5,21 €",
+          "bio": true
+        },
+        {
+          "nom": "Mataro (Mourvèdre)",
+          "appellation": "IGP Côtes Catalanes",
+          "millesime": "2025",
+          "couleur": "RGE",
+          "prix_normal_ht": 6.8,
+          "prix_promo_ht": 6.23,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Maison Cazes · tarif 60 cols 6,50 € → 5,96 € (11+1) · 120 cols 6,25 € en 5+1 → 5,21 €",
+          "bio": true
+        },
+        {
+          "nom": "Secret de Lunès Chardonnay",
+          "appellation": "IGP Pays d'Oc",
+          "millesime": "2025",
+          "couleur": "BLC",
+          "prix_normal_ht": 5.05,
+          "prix_promo_ht": 4.63,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Famille Jeanjean · tarif 60 cols 4,90 € → 4,49 € (11+1) · 120 cols 4,70 € en 5+1 → 3,92 €"
+        },
+        {
+          "nom": "Secret de Lunès Viognier",
+          "appellation": "IGP Pays d'Oc",
+          "millesime": "2025",
+          "couleur": "BLC",
+          "prix_normal_ht": 5.05,
+          "prix_promo_ht": 4.63,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Famille Jeanjean · tarif 60 cols 4,90 € → 4,49 € (11+1) · 120 cols 4,70 € en 5+1 → 3,92 €"
+        },
+        {
+          "nom": "Secret de Lunès Pinot Noir",
+          "appellation": "IGP Pays d'Oc",
+          "millesime": "2025",
+          "couleur": "RGE",
+          "prix_normal_ht": 5.05,
+          "prix_promo_ht": 4.63,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Famille Jeanjean · tarif 60 cols 4,90 € → 4,49 € (11+1) · 120 cols 4,70 € en 5+1 → 3,92 €"
+        },
+        {
+          "nom": "Secret de Lunès Blanc de Noirs",
+          "appellation": "Vin de France",
+          "millesime": "2025",
+          "couleur": "BLC",
+          "prix_normal_ht": 5.05,
+          "prix_promo_ht": 4.63,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Famille Jeanjean · tarif 60 cols 4,90 € → 4,49 € (11+1) · 120 cols 4,70 € en 5+1 → 3,92 €"
+        },
+        {
+          "nom": "Gassier — Le Pas du Moine 350",
+          "appellation": "AOP Côtes de Provence Sainte-Victoire",
+          "millesime": "2025",
+          "couleur": "ROS",
+          "prix_normal_ht": 10.65,
+          "prix_promo_ht": 8.88,
+          "mecanique": "5+1 dès 36 cols",
+          "note": "Gassier · tarif 60 cols 10,25 € → 8,54 € · 120 cols 9,80 € → 8,17 €",
+          "bio": true
+        },
+        {
+          "nom": "Laroche — Petit Chardonnay (9,5 % vol.)",
+          "appellation": "IGP Pays d'Oc",
+          "millesime": "2025",
+          "couleur": "BLC",
+          "prix_normal_ht": 5.55,
+          "prix_promo_ht": 5.09,
+          "mecanique": "11+1 dès 36 cols · 5+1 dès 120 cols",
+          "note": "Laroche · tarif 60 cols 5,35 € → 4,90 € (11+1) · 120 cols 5,15 € en 5+1 → 4,29 €"
+        },
+        {
+          "nom": "Maison Champy — Beaune Vieilles Vignes",
+          "appellation": "AOP Beaune",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "prix_normal_ht": 24.2,
+          "prix_promo_ht": 22.18,
+          "mecanique": "11+1 dès 36 cols",
+          "note": "Maison Champy · 60 cols 23,25 € → 21,31 € · 120 cols 22,30 € → 20,44 €"
+        },
+        {
+          "nom": "Maison Champy — Chorey-lès-Beaune (bio)",
+          "appellation": "AOP Chorey-lès-Beaune",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "prix_normal_ht": 24.2,
+          "prix_promo_ht": 22.18,
+          "mecanique": "11+1 dès 36 cols",
+          "note": "Maison Champy · 60 cols 23,25 € → 21,31 € · 120 cols 22,30 € → 20,44 €",
+          "bio": true
+        },
+        {
+          "nom": "Maison Champy — Pernand-Vergelesses 1er Cru",
+          "appellation": "AOP Pernand-Vergelesses Premier Cru",
+          "millesime": "2022",
+          "couleur": "RGE",
+          "prix_normal_ht": 28.15,
+          "prix_promo_ht": 25.8,
+          "mecanique": "11+1 dès 36 cols",
+          "note": "Maison Champy · 60 cols 27,00 € → 24,75 € · 120 cols 26,00 € → 23,83 €"
+        }
+      ],
+      "mecanique": {
+        "condition": "11+1 / 5+1",
+        "description": "Catalogue de promotions AdVini janvier-février 2027 : 11+1 dès 36 cols et 5+1 dès 120 cols sur Maison Cazes (Samso, Rolle In Stone, Mataro), Famille Jeanjean (Secret de Lunès ×4) et Laroche (Petit Chardonnay) ; 5+1 dès 36 cols sur Gassier Le Pas du Moine 350 ; 11+1 dès 36 cols sur Maison Champy (Beaune VV, Chorey-lès-Beaune, Pernand-Vergelesses 1er Cru).",
+        "panachable": false,
+        "cumulable": false,
+        "notes_conditions": "Prix catalogue sur la base des tarifs 2026 (colonnes 36 / 60 / 120 cols) jusqu'au 31/01/2027 inclus ; à partir du 01/02/2027, mêmes remises appliquées sur les tarifs 2027 en vigueur. Prix affichés : colonne 36 cols, tarif → prix unitaire après remise."
+      },
+      "validite": {
+        "debut": "2027-01-01",
+        "fin": "2027-02-28",
+        "note": "Du 1er janvier au 28 février 2027 (catalogue AdVini transmis le 29/12/2026)."
+      },
+      "target": "chr_caviste",
+      "logistique": {
+        "origine": "direct_fournisseur",
+        "franco": null,
+        "note": "Paliers de tarif 36 / 60 / 120 cols."
+      },
+      "notes_commerciales": "Succède à l'offre CHR novembre-décembre. Rangée en multi-régions (Roussillon, Languedoc, Provence, Bourgogne) en attendant de décider s'il faut la découper par maison. Aucune de ces 12 cuvées n'est en stock VINOM (export du 30/12) : commande directe AdVini.",
+      "alertes": [
+        "Prix calculés sur les tarifs 2026 jusqu'au 31/01 ; à partir du 01/02, remise appliquée sur les tarifs 2027 (prix à reconfirmer)",
+        "Gassier : 5+1 dès 36 cols (pas de 11+1)",
+        "Maison Champy : 11+1 sur tous les paliers, pas de 5+1"
+      ],
+      "source": {
+        "fichier": "VINOM PROMOS TEMP/Traité/ADVINI - Promo Janvier Fevrier 2027.pdf",
+        "parsing_method": "claude",
+        "parsing_date": "2026-12-30T16:30:00Z",
+        "status": "verifie"
+      },
+      "pdf": "https://nobullshitdrinks.github.io/vinom-promos/advini-promo-janvier-fevrier-2027.pdf"
     }
   ],
   "sponsors": [
